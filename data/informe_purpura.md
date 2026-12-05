@@ -11,9 +11,9 @@ Generado el 05/12/2026. Casos que conviene comprobar a mano:
 - Hydreigon: Exclusivo de Escarlata (hay que intercambiarlo)
 - Dragalge: Exclusivo de Escarlata (hay que intercambiarlo)
 - Oranguru: Exclusivo de Escarlata (hay que intercambiarlo)
-- Meowscarada: Evoluciona de Floragato (Evoluciona de Sprigatito (Inicial de Paldea: solo uno por partida (los otros, por intercambio)))
-- Skeledirge: Evoluciona de Crocalor (Evoluciona de Fuecoco (Inicial de Paldea: solo uno por partida (los otros, por intercambio)))
-- Quaquaval: Evoluciona de Quaxwell (Evoluciona de Quaxly (Inicial de Paldea: solo uno por partida (los otros, por intercambio)))
+- Meowscarada: Evoluciona de Floragato (inicial de Paldea: solo uno por partida, los otros por intercambio)
+- Skeledirge: Evoluciona de Crocalor (inicial de Paldea: solo uno por partida, los otros por intercambio)
+- Quaquaval: Evoluciona de Quaxwell (inicial de Paldea: solo uno por partida, los otros por intercambio)
 
 ## Reglas manuales aplicadas
 

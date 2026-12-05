@@ -65,6 +65,10 @@ def traducir_lugar(texto):
     return texto.replace(" , ", ", ")
 
 
+FIN_DE_SECCION = ("Flavor Text", "Attacks", "Pokémon Legends", "Pokémon Scarlet", "Level Up",
+                  "Stats", "Usage", "Evolutionary Chain")
+
+
 def bloque_purpura(slug):
     """Líneas de 'Locations' de Púrpura en el juego base, o None si no hay página."""
     html = descargar(f"https://www.serebii.net/pokedex-sv/{slug}/", HORAS, nombre_cache=f"sv_{slug}.html")
@@ -77,7 +81,9 @@ def bloque_purpura(slug):
         return []
     base = []
     for l in lineas[i + 1:]:
-        if l in CABECERAS_DLC or l.startswith("Flavor Text"):
+        # Fin del bloque del juego base: una cabecera de DLC o la siguiente sección de la página
+        # (en algunas páginas, como las de los Regis, tras "Locations" viene directamente "Attacks").
+        if l in CABECERAS_DLC or l.startswith(FIN_DE_SECCION):
             break
         base.append(l)
     if "Violet" not in base:
@@ -99,7 +105,9 @@ class Disponibilidad:
         if lineas is None:
             res = ("no", "No está en Escarlata/Púrpura", [])
         elif not lineas or all("Transfer from Pok" in l for l in lineas):
-            res = ("no", "No se puede capturar en Púrpura sin DLC (solo por HOME)", lineas)
+            evento = any("event" in l.lower() for l in lineas)
+            res = ("no", "No se puede capturar en Púrpura sin DLC (solo por HOME" +
+                   (" o en eventos)" if evento else ")"), lineas)
         else:
             res = self._clasificar(lineas, pid, profundidad)
         self.memo[slug] = res
@@ -133,7 +141,11 @@ class Disponibilidad:
                     n2 = "intercambio" if n2 == "facil" else n2
                     modos.append(f"Evoluciona de {pre} por intercambio")
                 else:
-                    modos.append(f"Evoluciona de {pre} ({c2})")
+                    if "inicial de paldea" in c2.lower():
+                        corto = "inicial de Paldea: solo uno por partida, los otros por intercambio"
+                    else:
+                        corto = c2 if len(c2) <= 90 else c2[:88].rsplit(",", 1)[0] + "…"
+                    modos.append(f"Evoluciona de {pre} ({corto})")
                 nivel = min(nivel, n2, key=NIVEL_ORDEN.get)
                 continue
             if l.startswith("Tera Raid"):
