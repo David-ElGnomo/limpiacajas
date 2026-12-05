@@ -52,6 +52,34 @@ function cargarCaja() {
 }
 const guardarCaja = () => localStorage.setItem(CLAVE, JSON.stringify(S.caja));
 
+/* Caja dentro de un enlace: "garchomp.h,cobalion,sylveon.he" (h=HOME, s=shiny, r=regalo, e=entrenado) */
+const MARCAS = { visitante: 'h', shiny: 's', regalo: 'r', entrenado: 'e' };
+function codificarCaja(caja) {
+  return caja.map(e => {
+    const m = Object.entries(MARCAS).filter(([k]) => e[k]).map(([, c]) => c).join('');
+    return e.id + (m ? '.' + m : '');
+  }).join(',');
+}
+function decodificarCaja(texto) {
+  return decodeURIComponent(texto).split(',').filter(Boolean).map((t, i) => {
+    const [id, m = ''] = t.split('.');
+    const e = { uid: Date.now().toString(36) + i, id };
+    for (const [k, c] of Object.entries(MARCAS)) e[k] = m.includes(c);
+    return e;
+  }).filter(e => S.porId.has(e.id));
+}
+function cajaDesdeEnlace() {
+  if (!location.hash.startsWith('#caja=')) return;
+  const nueva = decodificarCaja(location.hash.slice(6));
+  history.replaceState(null, '', location.pathname + location.search);
+  if (!nueva.length) return;
+  const aviso = S.caja.length ? ` Se reemplazarán los ${S.caja.length} que hay ahora en este navegador.` : '';
+  if (confirm(`¿Cargar ${nueva.length} Pokémon desde el enlace?${aviso}`)) {
+    S.caja = nueva;
+    guardarCaja();
+  }
+}
+
 /* ---------- análisis de un Pokémon ---------- */
 function infoChampions(p) {
   const hoy = hoyISO();
@@ -422,6 +450,17 @@ function pintarAjustes() {
     return div;
   }));
 
+  $('#enlace').onclick = async () => {
+    if (!S.caja.length) { alert('Tu caja está vacía.'); return; }
+    const url = location.origin + location.pathname + '#caja=' + codificarCaja(S.caja);
+    try {
+      if (navigator.share) { await navigator.share({ title: 'Mi caja de Limpiacajas', url }); return; }
+      await navigator.clipboard.writeText(url);
+      alert('Enlace copiado. Mándatelo y ábrelo en el otro dispositivo.');
+    } catch (err) {
+      if (err?.name !== 'AbortError') prompt('Copia este enlace y ábrelo en el otro dispositivo:', url);
+    }
+  };
   $('#exportar').onclick = () => {
     const blob = new Blob([JSON.stringify({ version: 1, fecha: new Date().toISOString(), caja: S.caja }, null, 1)], { type: 'application/json' });
     const a = document.createElement('a');
@@ -470,6 +509,7 @@ function montarPestanas() {
   const r = S.champions.regulacion;
   $('#insignia-reg').textContent = `${r.nombre} · hasta ${fecha(r.fin)}`;
   cargarCaja();
+  cajaDesdeEnlace();
   montarAutocompletado();
   $('#buscar-todos').oninput = pintarTodos;
   pintarCaja();

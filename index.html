@@ -6,7 +6,7 @@
 <title>Limpiacajas · Pokémon Champions</title>
 <meta name="theme-color" content="#4b3fb8">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📦</text></svg>">
-<link rel="stylesheet" href="estilos.css?v=4">
+<link rel="stylesheet" href="estilos.css?v=5">
 </head>
 <body>
 <header class="cabecera">
@@ -48,8 +48,10 @@
   <!-- DATOS / AJUSTES -->
   <section id="vista-ajustes" class="vista" hidden>
     <h2>Tus datos</h2>
-    <p class="nota">Tu caja se guarda solo en este navegador. Haz una copia de vez en cuando.</p>
+    <p class="nota">Tu caja se guarda solo en este navegador. Haz una copia de vez en cuando.
+      Para usarla en el móvil, pulsa «Pasar mi caja a otro dispositivo», mándate el enlace (WhatsApp, correo…) y ábrelo allí.</p>
     <div class="botones">
+      <button id="enlace">Pasar mi caja a otro dispositivo</button>
       <button id="exportar">Descargar copia</button>
       <label class="boton">Cargar copia<input id="importar" type="file" accept="application/json" hidden></label>
       <button id="vaciar" class="peligro">Vaciar caja</button>
@@ -84,6 +86,6 @@
   </li>
 </template>
 
-<script src="app.js?v=4"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>
