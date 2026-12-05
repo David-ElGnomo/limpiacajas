@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Limpiacajas · Pokémon Champions</title>
+<meta name="theme-color" content="#4b3fb8">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📦</text></svg>">
+<link rel="stylesheet" href="estilos.css?v=4">
+</head>
+<body>
+<header class="cabecera">
+  <div class="cabecera-fila">
+    <h1>Limpiacajas</h1>
+    <span id="insignia-reg" class="insignia">…</span>
+  </div>
+  <nav class="pestanas" role="tablist">
+    <button role="tab" data-vista="caja" aria-selected="true">Mi caja</button>
+    <button role="tab" data-vista="todos" aria-selected="false">Todos</button>
+    <button role="tab" data-vista="ajustes" aria-selected="false">Datos</button>
+  </nav>
+</header>
+
+<main>
+  <!-- MI CAJA -->
+  <section id="vista-caja" class="vista">
+    <div class="buscador">
+      <input id="buscar-anadir" type="search" autocomplete="off" placeholder="Añadir Pokémon a la caja…" aria-label="Añadir Pokémon">
+      <ul id="sugerencias" class="sugerencias" hidden></ul>
+    </div>
+    <div id="resumen" class="resumen"></div>
+    <div id="filtros-caja" class="chips"></div>
+    <ul id="lista-caja" class="tarjetas"></ul>
+    <p id="caja-vacia" class="vacio" hidden>
+      Tu caja está vacía. Escribe el nombre de un Pokémon arriba para añadirlo.<br>
+      Marca <b>HOME</b> en los que aparecen en la pantalla «Devolver a Pokémon HOME» del juego.
+    </p>
+  </section>
+
+  <!-- TODOS -->
+  <section id="vista-todos" class="vista" hidden>
+    <input id="buscar-todos" type="search" placeholder="Buscar…" aria-label="Buscar Pokémon">
+    <div id="filtros-todos" class="chips"></div>
+    <p id="cuenta-todos" class="nota"></p>
+    <ul id="lista-todos" class="tarjetas"></ul>
+  </section>
+
+  <!-- DATOS / AJUSTES -->
+  <section id="vista-ajustes" class="vista" hidden>
+    <h2>Tus datos</h2>
+    <p class="nota">Tu caja se guarda solo en este navegador. Haz una copia de vez en cuando.</p>
+    <div class="botones">
+      <button id="exportar">Descargar copia</button>
+      <label class="boton">Cargar copia<input id="importar" type="file" accept="application/json" hidden></label>
+      <button id="vaciar" class="peligro">Vaciar caja</button>
+    </div>
+    <h2>De dónde salen los datos</h2>
+    <div id="info-fuentes"></div>
+    <h2>Cómo decide</h2>
+    <ul class="explicacion">
+      <li><b class="v-home">Devuélvelo a HOME</b>: es visitante de HOME, al devolverlo no se pierde.</li>
+      <li><b class="v-soltar">Puedes soltarlo</b>: lo puedes volver a capturar en Púrpura (de forma permanente) y no destaca en uso.</li>
+      <li><b class="v-pensar">Prescindible</b>: no está en Púrpura y solo volvería al azar en el Roster Ranch, pero casi no se usa.</li>
+      <li><b class="v-pensar">Piénsatelo</b>: lo puedes capturar en Púrpura, pero se usa mucho o lo has entrenado.</li>
+      <li><b class="v-guardar">Guárdalo</b>: no podrías recuperarlo con seguridad (solo al azar en el Roster Ranch, único, evento, solo intercambio o juegos que no tienes) y se usa o lo has entrenado; o es shiny o de regalo.</li>
+    </ul>
+  </section>
+</main>
+
+<template id="tpl-tarjeta-caja">
+  <li class="tarjeta">
+    <img class="sprite" alt="" loading="lazy">
+    <div class="cuerpo">
+      <div class="titulo"><span class="nombre"></span><span class="veredicto"></span></div>
+      <ul class="razones"></ul>
+      <div class="marcas">
+        <label><input type="checkbox" data-marca="visitante"> HOME</label>
+        <label><input type="checkbox" data-marca="shiny"> Shiny</label>
+        <label><input type="checkbox" data-marca="regalo"> Regalo</label>
+        <label><input type="checkbox" data-marca="entrenado"> Entrenado</label>
+        <button class="quitar" title="Quitar de la caja" aria-label="Quitar de la caja">✕</button>
+      </div>
+    </div>
+  </li>
+</template>
+
+<script src="app.js?v=4"></script>
+</body>
+</html>

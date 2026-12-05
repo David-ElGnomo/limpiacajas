@@ -1,0 +1,5 @@
+scripts/cache/
+muestras/
+__pycache__/
+*.pyc
+.claude/

@@ -1,0 +1,8371 @@
+{
+ "generado": "2026-12-05T19:43:03",
+ "fuente": "Serebii.net (pokemonchampions), nombres: Showdown + PokéAPI",
+ "regulacion": {
+  "nombre": "M-D",
+  "inicio": "2026-12-02",
+  "fin": "2027-03-03"
+ },
+ "temporada": {
+  "nombre": "M-9",
+  "inicio": "2026-12-02",
+  "fin": "2027-01-06"
+ },
+ "rosters": [
+  {
+   "nombre": "Regular Roster M-D",
+   "inicio": "2026-12-02",
+   "fin": "2027-03-03",
+   "activo": true
+  },
+  {
+   "nombre": "Global Challenge 2027 Special Roster",
+   "inicio": "2026-09-18",
+   "fin": "2026-09-28",
+   "activo": false
+  },
+  {
+   "nombre": "Regular Roster M-C",
+   "inicio": null,
+   "fin": null,
+   "activo": false
+  },
+  {
+   "nombre": "2026 Worlds Commemorative Roster",
+   "inicio": "2026-08-24",
+   "fin": "2026-09-09",
+   "activo": false
+  },
+  {
+   "nombre": "Regular Roster M-B",
+   "inicio": null,
+   "fin": null,
+   "activo": false
+  },
+  {
+   "nombre": "Global Challenge 2026 Special Roster",
+   "inicio": "2026-04-24",
+   "fin": "2026-05-04",
+   "activo": false
+  },
+  {
+   "nombre": "Regular Roster M-A",
+   "inicio": "2026-04-08",
+   "fin": "2026-06-17",
+   "activo": false
+  }
+ ],
+ "pokemon": [
+  {
+   "id": "venusaur",
+   "num": 3,
+   "en": "Venusaur",
+   "es": "Venusaur",
+   "tipos": [
+    "Grass",
+    "Poison"
+   ],
+   "sprite": "venusaur",
+   "evoType": null,
+   "prevo": "ivysaur",
+   "slug": "venusaur",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Venusaur"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Global Challenge 2026 I Gift",
+     "desde": "2026-05-05",
+     "hasta": null
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "charizard",
+   "num": 6,
+   "en": "Charizard",
+   "es": "Charizard",
+   "tipos": [
+    "Fire",
+    "Flying"
+   ],
+   "sprite": "charizard",
+   "evoType": null,
+   "prevo": "charmeleon",
+   "slug": "charizard",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Charizard X",
+    "Mega Charizard Y"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "CoroCoro Distribution",
+     "desde": "2026-08-12",
+     "hasta": "2026-09-15"
+    },
+    {
+     "evento": "Japan Championships 2026 Gift",
+     "desde": "2026-06-06",
+     "hasta": "2026-06-14"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "blastoise",
+   "num": 9,
+   "en": "Blastoise",
+   "es": "Blastoise",
+   "tipos": [
+    "Water"
+   ],
+   "sprite": "blastoise",
+   "evoType": null,
+   "prevo": "wartortle",
+   "slug": "blastoise",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Blastoise"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "North America Internaional Championships 2026 Gift",
+     "desde": "2026-06-12",
+     "hasta": "2026-06-18"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "beedrill",
+   "num": 15,
+   "en": "Beedrill",
+   "es": "Beedrill",
+   "tipos": [
+    "Bug",
+    "Poison"
+   ],
+   "sprite": "beedrill",
+   "evoType": null,
+   "prevo": "kakuna",
+   "slug": "beedrill",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Beedrill"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "pidgeot",
+   "num": 18,
+   "en": "Pidgeot",
+   "es": "Pidgeot",
+   "tipos": [
+    "Normal",
+    "Flying"
+   ],
+   "sprite": "pidgeot",
+   "evoType": null,
+   "prevo": "pidgeotto",
+   "slug": "pidgeot",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Pidgeot"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "arbok",
+   "num": 24,
+   "en": "Arbok",
+   "es": "Arbok",
+   "tipos": [
+    "Poison"
+   ],
+   "sprite": "arbok",
+   "evoType": null,
+   "prevo": "ekans",
+   "slug": "arbok",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "pikachu",
+   "num": 25,
+   "en": "Pikachu",
+   "es": "Pikachu",
+   "tipos": [
+    "Electric"
+   ],
+   "sprite": "pikachu",
+   "evoType": "levelFriendship",
+   "prevo": "pichu",
+   "slug": "pikachu",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "raichu",
+   "num": 26,
+   "en": "Raichu",
+   "es": "Raichu",
+   "tipos": [
+    "Electric"
+   ],
+   "sprite": "raichu",
+   "evoType": "useItem",
+   "prevo": "pikachu",
+   "slug": "raichu",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Raichu X",
+    "Mega Raichu Y"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Mobile Release Special Distribution",
+     "desde": "2026-06-17",
+     "hasta": "2026-09-02"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "raichualola",
+   "num": 26,
+   "en": "Raichu-Alola",
+   "es": "Raichu de Alola",
+   "tipos": [
+    "Electric",
+    "Psychic"
+   ],
+   "sprite": "raichu-alola",
+   "evoType": "useItem",
+   "prevo": "pikachu",
+   "slug": "raichu",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Monthly Challenge Series August 2026 Distribution",
+     "desde": "2026-08-24",
+     "hasta": null
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "clefable",
+   "num": 36,
+   "en": "Clefable",
+   "es": "Clefable",
+   "tipos": [
+    "Fairy"
+   ],
+   "sprite": "clefable",
+   "evoType": "useItem",
+   "prevo": "clefairy",
+   "slug": "clefable",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Clefable"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "ninetales",
+   "num": 38,
+   "en": "Ninetales",
+   "es": "Ninetales",
+   "tipos": [
+    "Fire"
+   ],
+   "sprite": "ninetales",
+   "evoType": "useItem",
+   "prevo": "vulpix",
+   "slug": "ninetales",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "ninetalesalola",
+   "num": 38,
+   "en": "Ninetales-Alola",
+   "es": "Ninetales de Alola",
+   "tipos": [
+    "Ice",
+    "Fairy"
+   ],
+   "sprite": "ninetales-alola",
+   "evoType": "useItem",
+   "prevo": "vulpixalola",
+   "slug": "ninetales",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "wigglytuff",
+   "num": 40,
+   "en": "Wigglytuff",
+   "es": "Wigglytuff",
+   "tipos": [
+    "Normal",
+    "Fairy"
+   ],
+   "sprite": "wigglytuff",
+   "evoType": "useItem",
+   "prevo": "jigglypuff",
+   "slug": "wigglytuff",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "vileplume",
+   "num": 45,
+   "en": "Vileplume",
+   "es": "Vileplume",
+   "tipos": [
+    "Grass",
+    "Poison"
+   ],
+   "sprite": "vileplume",
+   "evoType": "useItem",
+   "prevo": "gloom",
+   "slug": "vileplume",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "persian",
+   "num": 53,
+   "en": "Persian",
+   "es": "Persian",
+   "tipos": [
+    "Normal"
+   ],
+   "sprite": "persian",
+   "evoType": null,
+   "prevo": "meowth",
+   "slug": "persian",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "persianalola",
+   "num": 53,
+   "en": "Persian-Alola",
+   "es": "Persian de Alola",
+   "tipos": [
+    "Dark"
+   ],
+   "sprite": "persian-alola",
+   "evoType": "levelFriendship",
+   "prevo": "meowthalola",
+   "slug": "persian",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "arcanine",
+   "num": 59,
+   "en": "Arcanine",
+   "es": "Arcanine",
+   "tipos": [
+    "Fire"
+   ],
+   "sprite": "arcanine",
+   "evoType": "useItem",
+   "prevo": "growlithe",
+   "slug": "arcanine",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "arcaninehisui",
+   "num": 59,
+   "en": "Arcanine-Hisui",
+   "es": "Arcanine de Hisui",
+   "tipos": [
+    "Fire",
+    "Rock"
+   ],
+   "sprite": "arcanine-hisui",
+   "evoType": "useItem",
+   "prevo": "growlithehisui",
+   "slug": "arcanine",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "alakazam",
+   "num": 65,
+   "en": "Alakazam",
+   "es": "Alakazam",
+   "tipos": [
+    "Psychic"
+   ],
+   "sprite": "alakazam",
+   "evoType": "trade",
+   "prevo": "kadabra",
+   "slug": "alakazam",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Alakazam"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "machamp",
+   "num": 68,
+   "en": "Machamp",
+   "es": "Machamp",
+   "tipos": [
+    "Fighting"
+   ],
+   "sprite": "machamp",
+   "evoType": "trade",
+   "prevo": "machoke",
+   "slug": "machamp",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Special code: CHAMP10N",
+     "desde": "2026-04-08",
+     "hasta": "2026-08-31"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "victreebel",
+   "num": 71,
+   "en": "Victreebel",
+   "es": "Victreebel",
+   "tipos": [
+    "Grass",
+    "Poison"
+   ],
+   "sprite": "victreebel",
+   "evoType": "useItem",
+   "prevo": "weepinbell",
+   "slug": "victreebel",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Victreebel"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "slowbro",
+   "num": 80,
+   "en": "Slowbro",
+   "es": "Slowbro",
+   "tipos": [
+    "Water",
+    "Psychic"
+   ],
+   "sprite": "slowbro",
+   "evoType": null,
+   "prevo": "slowpoke",
+   "slug": "slowbro",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Slowbro"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "slowbrogalar",
+   "num": 80,
+   "en": "Slowbro-Galar",
+   "es": "Slowbro de Galar",
+   "tipos": [
+    "Poison",
+    "Psychic"
+   ],
+   "sprite": "slowbro-galar",
+   "evoType": "useItem",
+   "prevo": "slowpokegalar",
+   "slug": "slowbro",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "farfetchd",
+   "num": 83,
+   "en": "Farfetch’d",
+   "es": "Farfetch’d",
+   "tipos": [
+    "Normal",
+    "Flying"
+   ],
+   "sprite": "farfetchd",
+   "evoType": null,
+   "prevo": null,
+   "slug": "farfetch'd",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "gengar",
+   "num": 94,
+   "en": "Gengar",
+   "es": "Gengar",
+   "tipos": [
+    "Ghost",
+    "Poison"
+   ],
+   "sprite": "gengar",
+   "evoType": "trade",
+   "prevo": "haunter",
+   "slug": "gengar",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Gengar"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-2",
+     "desde": "2026-05-13",
+     "hasta": "2026-06-17"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "kangaskhan",
+   "num": 115,
+   "en": "Kangaskhan",
+   "es": "Kangaskhan",
+   "tipos": [
+    "Normal"
+   ],
+   "sprite": "kangaskhan",
+   "evoType": null,
+   "prevo": null,
+   "slug": "kangaskhan",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Kangaskhan"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-2",
+     "desde": "2026-05-13",
+     "hasta": "2026-06-17"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "starmie",
+   "num": 121,
+   "en": "Starmie",
+   "es": "Starmie",
+   "tipos": [
+    "Water",
+    "Psychic"
+   ],
+   "sprite": "starmie",
+   "evoType": "useItem",
+   "prevo": "staryu",
+   "slug": "starmie",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Starmie"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-3",
+     "desde": "2026-06-17",
+     "hasta": "2026-07-08"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "mrmime",
+   "num": 122,
+   "en": "Mr. Mime",
+   "es": "Mr. Mime",
+   "tipos": [
+    "Psychic",
+    "Fairy"
+   ],
+   "sprite": "mrmime",
+   "evoType": "levelMove",
+   "prevo": "mimejr",
+   "slug": "mr.mime",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "pinsir",
+   "num": 127,
+   "en": "Pinsir",
+   "es": "Pinsir",
+   "tipos": [
+    "Bug"
+   ],
+   "sprite": "pinsir",
+   "evoType": null,
+   "prevo": null,
+   "slug": "pinsir",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Pinsir"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "tauros",
+   "num": 128,
+   "en": "Tauros",
+   "es": "Tauros",
+   "tipos": [
+    "Normal"
+   ],
+   "sprite": "tauros",
+   "evoType": null,
+   "prevo": null,
+   "slug": "tauros",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "taurospaldeaaqua",
+   "num": 128,
+   "en": "Tauros-Paldea-Aqua",
+   "es": "Tauros de Paldea (acuática)",
+   "tipos": [
+    "Fighting",
+    "Water"
+   ],
+   "sprite": "tauros-paldeaaqua",
+   "evoType": null,
+   "prevo": null,
+   "slug": "tauros",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "taurospaldeablaze",
+   "num": 128,
+   "en": "Tauros-Paldea-Blaze",
+   "es": "Tauros de Paldea (ardiente)",
+   "tipos": [
+    "Fighting",
+    "Fire"
+   ],
+   "sprite": "tauros-paldeablaze",
+   "evoType": null,
+   "prevo": null,
+   "slug": "tauros",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "taurospaldeacombat",
+   "num": 128,
+   "en": "Tauros-Paldea-Combat",
+   "es": "Tauros de Paldea (combatiente)",
+   "tipos": [
+    "Fighting"
+   ],
+   "sprite": "tauros-paldeacombat",
+   "evoType": null,
+   "prevo": null,
+   "slug": "tauros",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "gyarados",
+   "num": 130,
+   "en": "Gyarados",
+   "es": "Gyarados",
+   "tipos": [
+    "Water",
+    "Flying"
+   ],
+   "sprite": "gyarados",
+   "evoType": null,
+   "prevo": "magikarp",
+   "slug": "gyarados",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Gyarados"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Pokémon Sports Day VGC Livestream Distribution",
+     "desde": "2026-05-24",
+     "hasta": "2026-05-31"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "ditto",
+   "num": 132,
+   "en": "Ditto",
+   "es": "Ditto",
+   "tipos": [
+    "Normal"
+   ],
+   "sprite": "ditto",
+   "evoType": null,
+   "prevo": null,
+   "slug": "ditto",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "vaporeon",
+   "num": 134,
+   "en": "Vaporeon",
+   "es": "Vaporeon",
+   "tipos": [
+    "Water"
+   ],
+   "sprite": "vaporeon",
+   "evoType": "useItem",
+   "prevo": "eevee",
+   "slug": "vaporeon",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "jolteon",
+   "num": 135,
+   "en": "Jolteon",
+   "es": "Jolteon",
+   "tipos": [
+    "Electric"
+   ],
+   "sprite": "jolteon",
+   "evoType": "useItem",
+   "prevo": "eevee",
+   "slug": "jolteon",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "flareon",
+   "num": 136,
+   "en": "Flareon",
+   "es": "Flareon",
+   "tipos": [
+    "Fire"
+   ],
+   "sprite": "flareon",
+   "evoType": "useItem",
+   "prevo": "eevee",
+   "slug": "flareon",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "aerodactyl",
+   "num": 142,
+   "en": "Aerodactyl",
+   "es": "Aerodactyl",
+   "tipos": [
+    "Rock",
+    "Flying"
+   ],
+   "sprite": "aerodactyl",
+   "evoType": null,
+   "prevo": null,
+   "slug": "aerodactyl",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Aerodactyl"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "snorlax",
+   "num": 143,
+   "en": "Snorlax",
+   "es": "Snorlax",
+   "tipos": [
+    "Normal"
+   ],
+   "sprite": "snorlax",
+   "evoType": "levelFriendship",
+   "prevo": "munchlax",
+   "slug": "snorlax",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "dragonite",
+   "num": 149,
+   "en": "Dragonite",
+   "es": "Dragonite",
+   "tipos": [
+    "Dragon",
+    "Flying"
+   ],
+   "sprite": "dragonite",
+   "evoType": null,
+   "prevo": "dragonair",
+   "slug": "dragonite",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Dragonite"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Early download bonus gift",
+     "desde": "2026-04-08",
+     "hasta": "2026-08-31"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "meganium",
+   "num": 154,
+   "en": "Meganium",
+   "es": "Meganium",
+   "tipos": [
+    "Grass"
+   ],
+   "sprite": "meganium",
+   "evoType": null,
+   "prevo": "bayleef",
+   "slug": "meganium",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Meganium"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-1",
+     "desde": "2026-04-08",
+     "hasta": "2026-05-13"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "typhlosion",
+   "num": 157,
+   "en": "Typhlosion",
+   "es": "Typhlosion",
+   "tipos": [
+    "Fire"
+   ],
+   "sprite": "typhlosion",
+   "evoType": null,
+   "prevo": "quilava",
+   "slug": "typhlosion",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "typhlosionhisui",
+   "num": 157,
+   "en": "Typhlosion-Hisui",
+   "es": "Typhlosion de Hisui",
+   "tipos": [
+    "Fire",
+    "Ghost"
+   ],
+   "sprite": "typhlosion-hisui",
+   "evoType": null,
+   "prevo": "quilava",
+   "slug": "typhlosion",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "feraligatr",
+   "num": 160,
+   "en": "Feraligatr",
+   "es": "Feraligatr",
+   "tipos": [
+    "Water"
+   ],
+   "sprite": "feraligatr",
+   "evoType": null,
+   "prevo": "croconaw",
+   "slug": "feraligatr",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Feraligatr"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-1",
+     "desde": "2026-04-08",
+     "hasta": "2026-05-13"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "ariados",
+   "num": 168,
+   "en": "Ariados",
+   "es": "Ariados",
+   "tipos": [
+    "Bug",
+    "Poison"
+   ],
+   "sprite": "ariados",
+   "evoType": null,
+   "prevo": "spinarak",
+   "slug": "ariados",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "ampharos",
+   "num": 181,
+   "en": "Ampharos",
+   "es": "Ampharos",
+   "tipos": [
+    "Electric"
+   ],
+   "sprite": "ampharos",
+   "evoType": null,
+   "prevo": "flaaffy",
+   "slug": "ampharos",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Ampharos"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "azumarill",
+   "num": 184,
+   "en": "Azumarill",
+   "es": "Azumarill",
+   "tipos": [
+    "Water",
+    "Fairy"
+   ],
+   "sprite": "azumarill",
+   "evoType": null,
+   "prevo": "marill",
+   "slug": "azumarill",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "politoed",
+   "num": 186,
+   "en": "Politoed",
+   "es": "Politoed",
+   "tipos": [
+    "Water"
+   ],
+   "sprite": "politoed",
+   "evoType": "trade",
+   "prevo": "poliwhirl",
+   "slug": "politoed",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "espeon",
+   "num": 196,
+   "en": "Espeon",
+   "es": "Espeon",
+   "tipos": [
+    "Psychic"
+   ],
+   "sprite": "espeon",
+   "evoType": "levelFriendship",
+   "prevo": "eevee",
+   "slug": "espeon",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "umbreon",
+   "num": 197,
+   "en": "Umbreon",
+   "es": "Umbreon",
+   "tipos": [
+    "Dark"
+   ],
+   "sprite": "umbreon",
+   "evoType": "levelFriendship",
+   "prevo": "eevee",
+   "slug": "umbreon",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "slowking",
+   "num": 199,
+   "en": "Slowking",
+   "es": "Slowking",
+   "tipos": [
+    "Water",
+    "Psychic"
+   ],
+   "sprite": "slowking",
+   "evoType": "trade",
+   "prevo": "slowpoke",
+   "slug": "slowking",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "slowkinggalar",
+   "num": 199,
+   "en": "Slowking-Galar",
+   "es": "Slowking de Galar",
+   "tipos": [
+    "Poison",
+    "Psychic"
+   ],
+   "sprite": "slowking-galar",
+   "evoType": "useItem",
+   "prevo": "slowpokegalar",
+   "slug": "slowking",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "forretress",
+   "num": 205,
+   "en": "Forretress",
+   "es": "Forretress",
+   "tipos": [
+    "Bug",
+    "Steel"
+   ],
+   "sprite": "forretress",
+   "evoType": null,
+   "prevo": "pineco",
+   "slug": "forretress",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "steelix",
+   "num": 208,
+   "en": "Steelix",
+   "es": "Steelix",
+   "tipos": [
+    "Steel",
+    "Ground"
+   ],
+   "sprite": "steelix",
+   "evoType": "trade",
+   "prevo": "onix",
+   "slug": "steelix",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Steelix"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "qwilfish",
+   "num": 211,
+   "en": "Qwilfish",
+   "es": "Qwilfish",
+   "tipos": [
+    "Water",
+    "Poison"
+   ],
+   "sprite": "qwilfish",
+   "evoType": null,
+   "prevo": null,
+   "slug": "qwilfish",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "scizor",
+   "num": 212,
+   "en": "Scizor",
+   "es": "Scizor",
+   "tipos": [
+    "Bug",
+    "Steel"
+   ],
+   "sprite": "scizor",
+   "evoType": "trade",
+   "prevo": "scyther",
+   "slug": "scizor",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Scizor"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "heracross",
+   "num": 214,
+   "en": "Heracross",
+   "es": "Heracross",
+   "tipos": [
+    "Bug",
+    "Fighting"
+   ],
+   "sprite": "heracross",
+   "evoType": null,
+   "prevo": null,
+   "slug": "heracross",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Heracross"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "skarmory",
+   "num": 227,
+   "en": "Skarmory",
+   "es": "Skarmory",
+   "tipos": [
+    "Steel",
+    "Flying"
+   ],
+   "sprite": "skarmory",
+   "evoType": null,
+   "prevo": null,
+   "slug": "skarmory",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Skarmory"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-2",
+     "desde": "2026-05-13",
+     "hasta": "2026-06-17"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "houndoom",
+   "num": 229,
+   "en": "Houndoom",
+   "es": "Houndoom",
+   "tipos": [
+    "Dark",
+    "Fire"
+   ],
+   "sprite": "houndoom",
+   "evoType": null,
+   "prevo": "houndour",
+   "slug": "houndoom",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Houndoom"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "tyranitar",
+   "num": 248,
+   "en": "Tyranitar",
+   "es": "Tyranitar",
+   "tipos": [
+    "Rock",
+    "Dark"
+   ],
+   "sprite": "tyranitar",
+   "evoType": null,
+   "prevo": "pupitar",
+   "slug": "tyranitar",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Tyranitar"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Monthly Challenge Series June 2026 Distribution",
+     "desde": "2026-06-29",
+     "hasta": null
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "sceptile",
+   "num": 254,
+   "en": "Sceptile",
+   "es": "Sceptile",
+   "tipos": [
+    "Grass"
+   ],
+   "sprite": "sceptile",
+   "evoType": null,
+   "prevo": "grovyle",
+   "slug": "sceptile",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [
+    "Mega Sceptile"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-4",
+     "desde": "2026-07-08",
+     "hasta": "2026-08-05"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "blaziken",
+   "num": 257,
+   "en": "Blaziken",
+   "es": "Blaziken",
+   "tipos": [
+    "Fire",
+    "Fighting"
+   ],
+   "sprite": "blaziken",
+   "evoType": null,
+   "prevo": "combusken",
+   "slug": "blaziken",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [
+    "Mega Blaziken"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-4",
+     "desde": "2026-07-08",
+     "hasta": "2026-08-05"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "swampert",
+   "num": 260,
+   "en": "Swampert",
+   "es": "Swampert",
+   "tipos": [
+    "Water",
+    "Ground"
+   ],
+   "sprite": "swampert",
+   "evoType": null,
+   "prevo": "marshtomp",
+   "slug": "swampert",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [
+    "Mega Swampert"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-4",
+     "desde": "2026-07-08",
+     "hasta": "2026-08-05"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "pelipper",
+   "num": 279,
+   "en": "Pelipper",
+   "es": "Pelipper",
+   "tipos": [
+    "Water",
+    "Flying"
+   ],
+   "sprite": "pelipper",
+   "evoType": null,
+   "prevo": "wingull",
+   "slug": "pelipper",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "gardevoir",
+   "num": 282,
+   "en": "Gardevoir",
+   "es": "Gardevoir",
+   "tipos": [
+    "Psychic",
+    "Fairy"
+   ],
+   "sprite": "gardevoir",
+   "evoType": null,
+   "prevo": "kirlia",
+   "slug": "gardevoir",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Gardevoir"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Warm-Up Challenge Gift",
+     "desde": "2026-04-13",
+     "hasta": null
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "sableye",
+   "num": 302,
+   "en": "Sableye",
+   "es": "Sableye",
+   "tipos": [
+    "Dark",
+    "Ghost"
+   ],
+   "sprite": "sableye",
+   "evoType": null,
+   "prevo": null,
+   "slug": "sableye",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Sableye"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "mawile",
+   "num": 303,
+   "en": "Mawile",
+   "es": "Mawile",
+   "tipos": [
+    "Steel",
+    "Fairy"
+   ],
+   "sprite": "mawile",
+   "evoType": null,
+   "prevo": null,
+   "slug": "mawile",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [
+    "Mega Mawile"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Monthly Challenge Series July 2026 Distribution",
+     "desde": "2026-07-27",
+     "hasta": null
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "aggron",
+   "num": 306,
+   "en": "Aggron",
+   "es": "Aggron",
+   "tipos": [
+    "Steel",
+    "Rock"
+   ],
+   "sprite": "aggron",
+   "evoType": null,
+   "prevo": "lairon",
+   "slug": "aggron",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Aggron"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "medicham",
+   "num": 308,
+   "en": "Medicham",
+   "es": "Medicham",
+   "tipos": [
+    "Fighting",
+    "Psychic"
+   ],
+   "sprite": "medicham",
+   "evoType": null,
+   "prevo": "meditite",
+   "slug": "medicham",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Medicham"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "manectric",
+   "num": 310,
+   "en": "Manectric",
+   "es": "Manectric",
+   "tipos": [
+    "Electric"
+   ],
+   "sprite": "manectric",
+   "evoType": null,
+   "prevo": "electrike",
+   "slug": "manectric",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Manectric"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "swalot",
+   "num": 317,
+   "en": "Swalot",
+   "es": "Swalot",
+   "tipos": [
+    "Poison"
+   ],
+   "sprite": "swalot",
+   "evoType": null,
+   "prevo": "gulpin",
+   "slug": "swalot",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "sharpedo",
+   "num": 319,
+   "en": "Sharpedo",
+   "es": "Sharpedo",
+   "tipos": [
+    "Water",
+    "Dark"
+   ],
+   "sprite": "sharpedo",
+   "evoType": null,
+   "prevo": "carvanha",
+   "slug": "sharpedo",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Sharpedo"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "camerupt",
+   "num": 323,
+   "en": "Camerupt",
+   "es": "Camerupt",
+   "tipos": [
+    "Fire",
+    "Ground"
+   ],
+   "sprite": "camerupt",
+   "evoType": null,
+   "prevo": "numel",
+   "slug": "camerupt",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Camerupt"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "torkoal",
+   "num": 324,
+   "en": "Torkoal",
+   "es": "Torkoal",
+   "tipos": [
+    "Fire"
+   ],
+   "sprite": "torkoal",
+   "evoType": null,
+   "prevo": null,
+   "slug": "torkoal",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "grumpig",
+   "num": 326,
+   "en": "Grumpig",
+   "es": "Grumpig",
+   "tipos": [
+    "Psychic"
+   ],
+   "sprite": "grumpig",
+   "evoType": null,
+   "prevo": "spoink",
+   "slug": "grumpig",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "flygon",
+   "num": 330,
+   "en": "Flygon",
+   "es": "Flygon",
+   "tipos": [
+    "Ground",
+    "Dragon"
+   ],
+   "sprite": "flygon",
+   "evoType": null,
+   "prevo": "vibrava",
+   "slug": "flygon",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "altaria",
+   "num": 334,
+   "en": "Altaria",
+   "es": "Altaria",
+   "tipos": [
+    "Dragon",
+    "Flying"
+   ],
+   "sprite": "altaria",
+   "evoType": null,
+   "prevo": "swablu",
+   "slug": "altaria",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Altaria"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "zangoose",
+   "num": 335,
+   "en": "Zangoose",
+   "es": "Zangoose",
+   "tipos": [
+    "Normal"
+   ],
+   "sprite": "zangoose",
+   "evoType": null,
+   "prevo": null,
+   "slug": "zangoose",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "seviper",
+   "num": 336,
+   "en": "Seviper",
+   "es": "Seviper",
+   "tipos": [
+    "Poison"
+   ],
+   "sprite": "seviper",
+   "evoType": null,
+   "prevo": null,
+   "slug": "seviper",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "milotic",
+   "num": 350,
+   "en": "Milotic",
+   "es": "Milotic",
+   "tipos": [
+    "Water"
+   ],
+   "sprite": "milotic",
+   "evoType": "trade",
+   "prevo": "feebas",
+   "slug": "milotic",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "castform",
+   "num": 351,
+   "en": "Castform",
+   "es": "Castform",
+   "tipos": [
+    "Normal"
+   ],
+   "sprite": "castform",
+   "evoType": null,
+   "prevo": null,
+   "slug": "castform",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "kecleon",
+   "num": 352,
+   "en": "Kecleon",
+   "es": "Kecleon",
+   "tipos": [
+    "Normal"
+   ],
+   "sprite": "kecleon",
+   "evoType": null,
+   "prevo": null,
+   "slug": "kecleon",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "banette",
+   "num": 354,
+   "en": "Banette",
+   "es": "Banette",
+   "tipos": [
+    "Ghost"
+   ],
+   "sprite": "banette",
+   "evoType": null,
+   "prevo": "shuppet",
+   "slug": "banette",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Banette"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "chimecho",
+   "num": 358,
+   "en": "Chimecho",
+   "es": "Chimecho",
+   "tipos": [
+    "Psychic"
+   ],
+   "sprite": "chimecho",
+   "evoType": "levelFriendship",
+   "prevo": "chingling",
+   "slug": "chimecho",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Chimecho"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "absol",
+   "num": 359,
+   "en": "Absol",
+   "es": "Absol",
+   "tipos": [
+    "Dark"
+   ],
+   "sprite": "absol",
+   "evoType": null,
+   "prevo": null,
+   "slug": "absol",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Absol",
+    "Mega Absol Z"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-7",
+     "desde": "2026-10-07",
+     "hasta": "2026-11-04"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "glalie",
+   "num": 362,
+   "en": "Glalie",
+   "es": "Glalie",
+   "tipos": [
+    "Ice"
+   ],
+   "sprite": "glalie",
+   "evoType": null,
+   "prevo": "snorunt",
+   "slug": "glalie",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Glalie"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "salamence",
+   "num": 373,
+   "en": "Salamence",
+   "es": "Salamence",
+   "tipos": [
+    "Dragon",
+    "Flying"
+   ],
+   "sprite": "salamence",
+   "evoType": null,
+   "prevo": "shelgon",
+   "slug": "salamence",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [
+    "Mega Salamence"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-8",
+     "desde": null,
+     "hasta": null
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "metagross",
+   "num": 376,
+   "en": "Metagross",
+   "es": "Metagross",
+   "tipos": [
+    "Steel",
+    "Psychic"
+   ],
+   "sprite": "metagross",
+   "evoType": null,
+   "prevo": "metang",
+   "slug": "metagross",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [
+    "Mega Metagross"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-3",
+     "desde": "2026-06-17",
+     "hasta": "2026-07-08"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "regirock",
+   "num": 377,
+   "en": "Regirock",
+   "es": "Regirock",
+   "tipos": [
+    "Rock"
+   ],
+   "sprite": "regirock",
+   "evoType": null,
+   "prevo": null,
+   "slug": "regirock",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "especial",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "regice",
+   "num": 378,
+   "en": "Regice",
+   "es": "Regice",
+   "tipos": [
+    "Ice"
+   ],
+   "sprite": "regice",
+   "evoType": null,
+   "prevo": null,
+   "slug": "regice",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "especial",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "registeel",
+   "num": 379,
+   "en": "Registeel",
+   "es": "Registeel",
+   "tipos": [
+    "Steel"
+   ],
+   "sprite": "registeel",
+   "evoType": null,
+   "prevo": null,
+   "slug": "registeel",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "especial",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "latias",
+   "num": 380,
+   "en": "Latias",
+   "es": "Latias",
+   "tipos": [
+    "Dragon",
+    "Psychic"
+   ],
+   "sprite": "latias",
+   "evoType": null,
+   "prevo": null,
+   "slug": "latias",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [
+    "Mega Latias"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "especial",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-9",
+     "desde": "2026-12-02",
+     "hasta": null
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "latios",
+   "num": 381,
+   "en": "Latios",
+   "es": "Latios",
+   "tipos": [
+    "Dragon",
+    "Psychic"
+   ],
+   "sprite": "latios",
+   "evoType": null,
+   "prevo": null,
+   "slug": "latios",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [
+    "Mega Latios"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "especial",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-9",
+     "desde": "2026-12-02",
+     "hasta": null
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "torterra",
+   "num": 389,
+   "en": "Torterra",
+   "es": "Torterra",
+   "tipos": [
+    "Grass",
+    "Ground"
+   ],
+   "sprite": "torterra",
+   "evoType": null,
+   "prevo": "grotle",
+   "slug": "torterra",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "infernape",
+   "num": 392,
+   "en": "Infernape",
+   "es": "Infernape",
+   "tipos": [
+    "Fire",
+    "Fighting"
+   ],
+   "sprite": "infernape",
+   "evoType": null,
+   "prevo": "monferno",
+   "slug": "infernape",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "empoleon",
+   "num": 395,
+   "en": "Empoleon",
+   "es": "Empoleon",
+   "tipos": [
+    "Water",
+    "Steel"
+   ],
+   "sprite": "empoleon",
+   "evoType": null,
+   "prevo": "prinplup",
+   "slug": "empoleon",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "staraptor",
+   "num": 398,
+   "en": "Staraptor",
+   "es": "Staraptor",
+   "tipos": [
+    "Normal",
+    "Flying"
+   ],
+   "sprite": "staraptor",
+   "evoType": null,
+   "prevo": "staravia",
+   "slug": "staraptor",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [
+    "Mega Staraptor"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "luxray",
+   "num": 405,
+   "en": "Luxray",
+   "es": "Luxray",
+   "tipos": [
+    "Electric"
+   ],
+   "sprite": "luxray",
+   "evoType": null,
+   "prevo": "luxio",
+   "slug": "luxray",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "roserade",
+   "num": 407,
+   "en": "Roserade",
+   "es": "Roserade",
+   "tipos": [
+    "Grass",
+    "Poison"
+   ],
+   "sprite": "roserade",
+   "evoType": "useItem",
+   "prevo": "roselia",
+   "slug": "roserade",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "rampardos",
+   "num": 409,
+   "en": "Rampardos",
+   "es": "Rampardos",
+   "tipos": [
+    "Rock"
+   ],
+   "sprite": "rampardos",
+   "evoType": null,
+   "prevo": "cranidos",
+   "slug": "rampardos",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "bastiodon",
+   "num": 411,
+   "en": "Bastiodon",
+   "es": "Bastiodon",
+   "tipos": [
+    "Rock",
+    "Steel"
+   ],
+   "sprite": "bastiodon",
+   "evoType": null,
+   "prevo": "shieldon",
+   "slug": "bastiodon",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "lopunny",
+   "num": 428,
+   "en": "Lopunny",
+   "es": "Lopunny",
+   "tipos": [
+    "Normal"
+   ],
+   "sprite": "lopunny",
+   "evoType": "levelFriendship",
+   "prevo": "buneary",
+   "slug": "lopunny",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Lopunny"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "spiritomb",
+   "num": 442,
+   "en": "Spiritomb",
+   "es": "Spiritomb",
+   "tipos": [
+    "Ghost",
+    "Dark"
+   ],
+   "sprite": "spiritomb",
+   "evoType": null,
+   "prevo": null,
+   "slug": "spiritomb",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "garchomp",
+   "num": 445,
+   "en": "Garchomp",
+   "es": "Garchomp",
+   "tipos": [
+    "Dragon",
+    "Ground"
+   ],
+   "sprite": "garchomp",
+   "evoType": null,
+   "prevo": "gabite",
+   "slug": "garchomp",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Garchomp",
+    "Mega Garchomp Z"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-8",
+     "desde": null,
+     "hasta": null
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "lucario",
+   "num": 448,
+   "en": "Lucario",
+   "es": "Lucario",
+   "tipos": [
+    "Fighting",
+    "Steel"
+   ],
+   "sprite": "lucario",
+   "evoType": "levelFriendship",
+   "prevo": "riolu",
+   "slug": "lucario",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Lucario",
+    "Mega Lucario Z"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-6",
+     "desde": "2026-09-09",
+     "hasta": "2026-10-07"
+    },
+    {
+     "evento": "CoroCoro distribution",
+     "desde": "2026-07-15",
+     "hasta": "2026-08-15"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "hippowdon",
+   "num": 450,
+   "en": "Hippowdon",
+   "es": "Hippowdon",
+   "tipos": [
+    "Ground"
+   ],
+   "sprite": "hippowdon",
+   "evoType": null,
+   "prevo": "hippopotas",
+   "slug": "hippowdon",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "toxicroak",
+   "num": 454,
+   "en": "Toxicroak",
+   "es": "Toxicroak",
+   "tipos": [
+    "Poison",
+    "Fighting"
+   ],
+   "sprite": "toxicroak",
+   "evoType": null,
+   "prevo": "croagunk",
+   "slug": "toxicroak",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "abomasnow",
+   "num": 460,
+   "en": "Abomasnow",
+   "es": "Abomasnow",
+   "tipos": [
+    "Grass",
+    "Ice"
+   ],
+   "sprite": "abomasnow",
+   "evoType": null,
+   "prevo": "snover",
+   "slug": "abomasnow",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Abomasnow"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "weavile",
+   "num": 461,
+   "en": "Weavile",
+   "es": "Weavile",
+   "tipos": [
+    "Dark",
+    "Ice"
+   ],
+   "sprite": "weavile",
+   "evoType": "levelHold",
+   "prevo": "sneasel",
+   "slug": "weavile",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "rhyperior",
+   "num": 464,
+   "en": "Rhyperior",
+   "es": "Rhyperior",
+   "tipos": [
+    "Ground",
+    "Rock"
+   ],
+   "sprite": "rhyperior",
+   "evoType": "trade",
+   "prevo": "rhydon",
+   "slug": "rhyperior",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "leafeon",
+   "num": 470,
+   "en": "Leafeon",
+   "es": "Leafeon",
+   "tipos": [
+    "Grass"
+   ],
+   "sprite": "leafeon",
+   "evoType": "useItem",
+   "prevo": "eevee",
+   "slug": "leafeon",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "glaceon",
+   "num": 471,
+   "en": "Glaceon",
+   "es": "Glaceon",
+   "tipos": [
+    "Ice"
+   ],
+   "sprite": "glaceon",
+   "evoType": "useItem",
+   "prevo": "eevee",
+   "slug": "glaceon",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "gliscor",
+   "num": 472,
+   "en": "Gliscor",
+   "es": "Gliscor",
+   "tipos": [
+    "Ground",
+    "Flying"
+   ],
+   "sprite": "gliscor",
+   "evoType": "levelHold",
+   "prevo": "gligar",
+   "slug": "gliscor",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "mamoswine",
+   "num": 473,
+   "en": "Mamoswine",
+   "es": "Mamoswine",
+   "tipos": [
+    "Ice",
+    "Ground"
+   ],
+   "sprite": "mamoswine",
+   "evoType": "levelMove",
+   "prevo": "piloswine",
+   "slug": "mamoswine",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "porygonz",
+   "num": 474,
+   "en": "Porygon-Z",
+   "es": "Porygon-Z",
+   "tipos": [
+    "Normal"
+   ],
+   "sprite": "porygonz",
+   "evoType": "trade",
+   "prevo": "porygon2",
+   "slug": "porygon-z",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "gallade",
+   "num": 475,
+   "en": "Gallade",
+   "es": "Gallade",
+   "tipos": [
+    "Psychic",
+    "Fighting"
+   ],
+   "sprite": "gallade",
+   "evoType": "useItem",
+   "prevo": "kirlia",
+   "slug": "gallade",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Gallade"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Monthly Challenge Series May 2026 Distribution",
+     "desde": "2026-06-01",
+     "hasta": null
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "froslass",
+   "num": 478,
+   "en": "Froslass",
+   "es": "Froslass",
+   "tipos": [
+    "Ice",
+    "Ghost"
+   ],
+   "sprite": "froslass",
+   "evoType": "useItem",
+   "prevo": "snorunt",
+   "slug": "froslass",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Froslass"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "rotom",
+   "num": 479,
+   "en": "Rotom",
+   "es": "Rotom",
+   "tipos": [
+    "Electric",
+    "Ghost"
+   ],
+   "sprite": "rotom",
+   "evoType": null,
+   "prevo": null,
+   "slug": "rotom",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "rotomfan",
+   "num": 479,
+   "en": "Rotom-Fan",
+   "es": "Rotom Ventilador",
+   "tipos": [
+    "Electric",
+    "Flying"
+   ],
+   "sprite": "rotom-fan",
+   "evoType": null,
+   "prevo": null,
+   "slug": "rotom",
+   "legal": true,
+   "legalSupuesto": true,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "rotomfrost",
+   "num": 479,
+   "en": "Rotom-Frost",
+   "es": "Rotom Frío",
+   "tipos": [
+    "Electric",
+    "Ice"
+   ],
+   "sprite": "rotom-frost",
+   "evoType": null,
+   "prevo": null,
+   "slug": "rotom",
+   "legal": true,
+   "legalSupuesto": true,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "rotomheat",
+   "num": 479,
+   "en": "Rotom-Heat",
+   "es": "Rotom Calor",
+   "tipos": [
+    "Electric",
+    "Fire"
+   ],
+   "sprite": "rotom-heat",
+   "evoType": null,
+   "prevo": null,
+   "slug": "rotom",
+   "legal": true,
+   "legalSupuesto": true,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "rotommow",
+   "num": 479,
+   "en": "Rotom-Mow",
+   "es": "Rotom Corte",
+   "tipos": [
+    "Electric",
+    "Grass"
+   ],
+   "sprite": "rotom-mow",
+   "evoType": null,
+   "prevo": null,
+   "slug": "rotom",
+   "legal": true,
+   "legalSupuesto": true,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "rotomwash",
+   "num": 479,
+   "en": "Rotom-Wash",
+   "es": "Rotom Lavado",
+   "tipos": [
+    "Electric",
+    "Water"
+   ],
+   "sprite": "rotom-wash",
+   "evoType": null,
+   "prevo": null,
+   "slug": "rotom",
+   "legal": true,
+   "legalSupuesto": true,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "heatran",
+   "num": 485,
+   "en": "Heatran",
+   "es": "Heatran",
+   "tipos": [
+    "Fire",
+    "Steel"
+   ],
+   "sprite": "heatran",
+   "evoType": null,
+   "prevo": null,
+   "slug": "heatran",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [
+    "Mega Heatran"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "especial",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "regigigas",
+   "num": 486,
+   "en": "Regigigas",
+   "es": "Regigigas",
+   "tipos": [
+    "Normal"
+   ],
+   "sprite": "regigigas",
+   "evoType": null,
+   "prevo": null,
+   "slug": "regigigas",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "especial",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "serperior",
+   "num": 497,
+   "en": "Serperior",
+   "es": "Serperior",
+   "tipos": [
+    "Grass"
+   ],
+   "sprite": "serperior",
+   "evoType": null,
+   "prevo": "servine",
+   "slug": "serperior",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "emboar",
+   "num": 500,
+   "en": "Emboar",
+   "es": "Emboar",
+   "tipos": [
+    "Fire",
+    "Fighting"
+   ],
+   "sprite": "emboar",
+   "evoType": null,
+   "prevo": "pignite",
+   "slug": "emboar",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Emboar"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-1",
+     "desde": "2026-04-08",
+     "hasta": "2026-05-13"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "samurott",
+   "num": 503,
+   "en": "Samurott",
+   "es": "Samurott",
+   "tipos": [
+    "Water"
+   ],
+   "sprite": "samurott",
+   "evoType": null,
+   "prevo": "dewott",
+   "slug": "samurott",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "samurotthisui",
+   "num": 503,
+   "en": "Samurott-Hisui",
+   "es": "Samurott de Hisui",
+   "tipos": [
+    "Water",
+    "Dark"
+   ],
+   "sprite": "samurott-hisui",
+   "evoType": null,
+   "prevo": "dewott",
+   "slug": "samurott",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "watchog",
+   "num": 505,
+   "en": "Watchog",
+   "es": "Watchog",
+   "tipos": [
+    "Normal"
+   ],
+   "sprite": "watchog",
+   "evoType": null,
+   "prevo": "patrat",
+   "slug": "watchog",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "liepard",
+   "num": 510,
+   "en": "Liepard",
+   "es": "Liepard",
+   "tipos": [
+    "Dark"
+   ],
+   "sprite": "liepard",
+   "evoType": null,
+   "prevo": "purrloin",
+   "slug": "liepard",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "simisage",
+   "num": 512,
+   "en": "Simisage",
+   "es": "Simisage",
+   "tipos": [
+    "Grass"
+   ],
+   "sprite": "simisage",
+   "evoType": "useItem",
+   "prevo": "pansage",
+   "slug": "simisage",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "simisear",
+   "num": 514,
+   "en": "Simisear",
+   "es": "Simisear",
+   "tipos": [
+    "Fire"
+   ],
+   "sprite": "simisear",
+   "evoType": "useItem",
+   "prevo": "pansear",
+   "slug": "simisear",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "simipour",
+   "num": 516,
+   "en": "Simipour",
+   "es": "Simipour",
+   "tipos": [
+    "Water"
+   ],
+   "sprite": "simipour",
+   "evoType": "useItem",
+   "prevo": "panpour",
+   "slug": "simipour",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "musharna",
+   "num": 518,
+   "en": "Musharna",
+   "es": "Musharna",
+   "tipos": [
+    "Psychic"
+   ],
+   "sprite": "musharna",
+   "evoType": "useItem",
+   "prevo": "munna",
+   "slug": "musharna",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "excadrill",
+   "num": 530,
+   "en": "Excadrill",
+   "es": "Excadrill",
+   "tipos": [
+    "Ground",
+    "Steel"
+   ],
+   "sprite": "excadrill",
+   "evoType": null,
+   "prevo": "drilbur",
+   "slug": "excadrill",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Excadrill"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-5",
+     "desde": "2026-08-05",
+     "hasta": "2026-09-02"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "audino",
+   "num": 531,
+   "en": "Audino",
+   "es": "Audino",
+   "tipos": [
+    "Normal"
+   ],
+   "sprite": "audino",
+   "evoType": null,
+   "prevo": null,
+   "slug": "audino",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Audino"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "conkeldurr",
+   "num": 534,
+   "en": "Conkeldurr",
+   "es": "Conkeldurr",
+   "tipos": [
+    "Fighting"
+   ],
+   "sprite": "conkeldurr",
+   "evoType": "trade",
+   "prevo": "gurdurr",
+   "slug": "conkeldurr",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "scolipede",
+   "num": 545,
+   "en": "Scolipede",
+   "es": "Scolipede",
+   "tipos": [
+    "Bug",
+    "Poison"
+   ],
+   "sprite": "scolipede",
+   "evoType": null,
+   "prevo": "whirlipede",
+   "slug": "scolipede",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [
+    "Mega Scolipede"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "whimsicott",
+   "num": 547,
+   "en": "Whimsicott",
+   "es": "Whimsicott",
+   "tipos": [
+    "Grass",
+    "Fairy"
+   ],
+   "sprite": "whimsicott",
+   "evoType": "useItem",
+   "prevo": "cottonee",
+   "slug": "whimsicott",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "krookodile",
+   "num": 553,
+   "en": "Krookodile",
+   "es": "Krookodile",
+   "tipos": [
+    "Ground",
+    "Dark"
+   ],
+   "sprite": "krookodile",
+   "evoType": null,
+   "prevo": "krokorok",
+   "slug": "krookodile",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "scrafty",
+   "num": 560,
+   "en": "Scrafty",
+   "es": "Scrafty",
+   "tipos": [
+    "Dark",
+    "Fighting"
+   ],
+   "sprite": "scrafty",
+   "evoType": null,
+   "prevo": "scraggy",
+   "slug": "scrafty",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [
+    "Mega Scrafty"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-5",
+     "desde": "2026-08-05",
+     "hasta": "2026-09-02"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "cofagrigus",
+   "num": 563,
+   "en": "Cofagrigus",
+   "es": "Cofagrigus",
+   "tipos": [
+    "Ghost"
+   ],
+   "sprite": "cofagrigus",
+   "evoType": null,
+   "prevo": "yamask",
+   "slug": "cofagrigus",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "garbodor",
+   "num": 569,
+   "en": "Garbodor",
+   "es": "Garbodor",
+   "tipos": [
+    "Poison"
+   ],
+   "sprite": "garbodor",
+   "evoType": null,
+   "prevo": "trubbish",
+   "slug": "garbodor",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "zoroark",
+   "num": 571,
+   "en": "Zoroark",
+   "es": "Zoroark",
+   "tipos": [
+    "Dark"
+   ],
+   "sprite": "zoroark",
+   "evoType": null,
+   "prevo": "zorua",
+   "slug": "zoroark",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "zoroarkhisui",
+   "num": 571,
+   "en": "Zoroark-Hisui",
+   "es": "Zoroark de Hisui",
+   "tipos": [
+    "Normal",
+    "Ghost"
+   ],
+   "sprite": "zoroark-hisui",
+   "evoType": null,
+   "prevo": "zoruahisui",
+   "slug": "zoroark",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "reuniclus",
+   "num": 579,
+   "en": "Reuniclus",
+   "es": "Reuniclus",
+   "tipos": [
+    "Psychic"
+   ],
+   "sprite": "reuniclus",
+   "evoType": null,
+   "prevo": "duosion",
+   "slug": "reuniclus",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "vanilluxe",
+   "num": 584,
+   "en": "Vanilluxe",
+   "es": "Vanilluxe",
+   "tipos": [
+    "Ice"
+   ],
+   "sprite": "vanilluxe",
+   "evoType": null,
+   "prevo": "vanillish",
+   "slug": "vanilluxe",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "emolga",
+   "num": 587,
+   "en": "Emolga",
+   "es": "Emolga",
+   "tipos": [
+    "Electric",
+    "Flying"
+   ],
+   "sprite": "emolga",
+   "evoType": null,
+   "prevo": null,
+   "slug": "emolga",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "eelektross",
+   "num": 604,
+   "en": "Eelektross",
+   "es": "Eelektross",
+   "tipos": [
+    "Electric"
+   ],
+   "sprite": "eelektross",
+   "evoType": "useItem",
+   "prevo": "eelektrik",
+   "slug": "eelektross",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [
+    "Mega Eelektross"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-3",
+     "desde": "2026-06-17",
+     "hasta": "2026-07-08"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "chandelure",
+   "num": 609,
+   "en": "Chandelure",
+   "es": "Chandelure",
+   "tipos": [
+    "Ghost",
+    "Fire"
+   ],
+   "sprite": "chandelure",
+   "evoType": "useItem",
+   "prevo": "lampent",
+   "slug": "chandelure",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Chandelure"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-5",
+     "desde": "2026-08-05",
+     "hasta": "2026-09-02"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "beartic",
+   "num": 614,
+   "en": "Beartic",
+   "es": "Beartic",
+   "tipos": [
+    "Ice"
+   ],
+   "sprite": "beartic",
+   "evoType": null,
+   "prevo": "cubchoo",
+   "slug": "beartic",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "cryogonal",
+   "num": 615,
+   "en": "Cryogonal",
+   "es": "Cryogonal",
+   "tipos": [
+    "Ice"
+   ],
+   "sprite": "cryogonal",
+   "evoType": null,
+   "prevo": null,
+   "slug": "cryogonal",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "stunfisk",
+   "num": 618,
+   "en": "Stunfisk",
+   "es": "Stunfisk",
+   "tipos": [
+    "Ground",
+    "Electric"
+   ],
+   "sprite": "stunfisk",
+   "evoType": null,
+   "prevo": null,
+   "slug": "stunfisk",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "stunfiskgalar",
+   "num": 618,
+   "en": "Stunfisk-Galar",
+   "es": "Stunfisk de Galar",
+   "tipos": [
+    "Ground",
+    "Steel"
+   ],
+   "sprite": "stunfisk-galar",
+   "evoType": null,
+   "prevo": null,
+   "slug": "stunfisk",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "golurk",
+   "num": 623,
+   "en": "Golurk",
+   "es": "Golurk",
+   "tipos": [
+    "Ground",
+    "Ghost"
+   ],
+   "sprite": "golurk",
+   "evoType": null,
+   "prevo": "golett",
+   "slug": "golurk",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Golurk"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "hydreigon",
+   "num": 635,
+   "en": "Hydreigon",
+   "es": "Hydreigon",
+   "tipos": [
+    "Dark",
+    "Dragon"
+   ],
+   "sprite": "hydreigon",
+   "evoType": null,
+   "prevo": "zweilous",
+   "slug": "hydreigon",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "volcarona",
+   "num": 637,
+   "en": "Volcarona",
+   "es": "Volcarona",
+   "tipos": [
+    "Bug",
+    "Fire"
+   ],
+   "sprite": "volcarona",
+   "evoType": null,
+   "prevo": "larvesta",
+   "slug": "volcarona",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "cobalion",
+   "num": 638,
+   "en": "Cobalion",
+   "es": "Cobalion",
+   "tipos": [
+    "Steel",
+    "Fighting"
+   ],
+   "sprite": "cobalion",
+   "evoType": null,
+   "prevo": null,
+   "slug": "cobalion",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "especial",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "terrakion",
+   "num": 639,
+   "en": "Terrakion",
+   "es": "Terrakion",
+   "tipos": [
+    "Rock",
+    "Fighting"
+   ],
+   "sprite": "terrakion",
+   "evoType": null,
+   "prevo": null,
+   "slug": "terrakion",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "especial",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "virizion",
+   "num": 640,
+   "en": "Virizion",
+   "es": "Virizion",
+   "tipos": [
+    "Grass",
+    "Fighting"
+   ],
+   "sprite": "virizion",
+   "evoType": null,
+   "prevo": null,
+   "slug": "virizion",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "especial",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "chesnaught",
+   "num": 652,
+   "en": "Chesnaught",
+   "es": "Chesnaught",
+   "tipos": [
+    "Grass",
+    "Fighting"
+   ],
+   "sprite": "chesnaught",
+   "evoType": null,
+   "prevo": "quilladin",
+   "slug": "chesnaught",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Chesnaught"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "delphox",
+   "num": 655,
+   "en": "Delphox",
+   "es": "Delphox",
+   "tipos": [
+    "Fire",
+    "Psychic"
+   ],
+   "sprite": "delphox",
+   "evoType": null,
+   "prevo": "braixen",
+   "slug": "delphox",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Delphox"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "greninja",
+   "num": 658,
+   "en": "Greninja",
+   "es": "Greninja",
+   "tipos": [
+    "Water",
+    "Dark"
+   ],
+   "sprite": "greninja",
+   "evoType": null,
+   "prevo": "frogadier",
+   "slug": "greninja",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Greninja"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    },
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "especial",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "diggersby",
+   "num": 660,
+   "en": "Diggersby",
+   "es": "Diggersby",
+   "tipos": [
+    "Normal",
+    "Ground"
+   ],
+   "sprite": "diggersby",
+   "evoType": null,
+   "prevo": "bunnelby",
+   "slug": "diggersby",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "talonflame",
+   "num": 663,
+   "en": "Talonflame",
+   "es": "Talonflame",
+   "tipos": [
+    "Fire",
+    "Flying"
+   ],
+   "sprite": "talonflame",
+   "evoType": null,
+   "prevo": "fletchinder",
+   "slug": "talonflame",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "vivillon",
+   "num": 666,
+   "en": "Vivillon",
+   "es": "Vivillon",
+   "tipos": [
+    "Bug",
+    "Flying"
+   ],
+   "sprite": "vivillon",
+   "evoType": null,
+   "prevo": "spewpa",
+   "slug": "vivillon",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "pyroar",
+   "num": 668,
+   "en": "Pyroar",
+   "es": "Pyroar",
+   "tipos": [
+    "Fire",
+    "Normal"
+   ],
+   "sprite": "pyroar",
+   "evoType": null,
+   "prevo": "litleo",
+   "slug": "pyroar",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [
+    "Mega Pyroar"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "floette",
+   "num": 670,
+   "en": "Floette",
+   "es": "Floette",
+   "tipos": [
+    "Fairy"
+   ],
+   "sprite": "floette",
+   "evoType": null,
+   "prevo": "flabebe",
+   "slug": "floette",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Floette"
+   ],
+   "ranch": [],
+   "regalos": [],
+   "soloTransferencia": true
+  },
+  {
+   "id": "floetteeternal",
+   "num": 670,
+   "en": "Floette-Eternal",
+   "es": "Floette Flor Eterna",
+   "tipos": [
+    "Fairy"
+   ],
+   "sprite": "floette-eternal",
+   "evoType": null,
+   "prevo": null,
+   "slug": "floette",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "florges",
+   "num": 671,
+   "en": "Florges",
+   "es": "Florges",
+   "tipos": [
+    "Fairy"
+   ],
+   "sprite": "florges",
+   "evoType": "useItem",
+   "prevo": "floette",
+   "slug": "florges",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    },
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    },
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    },
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    },
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "gogoat",
+   "num": 673,
+   "en": "Gogoat",
+   "es": "Gogoat",
+   "tipos": [
+    "Grass"
+   ],
+   "sprite": "gogoat",
+   "evoType": null,
+   "prevo": "skiddo",
+   "slug": "gogoat",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "pangoro",
+   "num": 675,
+   "en": "Pangoro",
+   "es": "Pangoro",
+   "tipos": [
+    "Fighting",
+    "Dark"
+   ],
+   "sprite": "pangoro",
+   "evoType": null,
+   "prevo": "pancham",
+   "slug": "pangoro",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "furfrou",
+   "num": 676,
+   "en": "Furfrou",
+   "es": "Furfrou",
+   "tipos": [
+    "Normal"
+   ],
+   "sprite": "furfrou",
+   "evoType": null,
+   "prevo": null,
+   "slug": "furfrou",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    },
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    },
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "meowstic",
+   "num": 678,
+   "en": "Meowstic",
+   "es": "Meowstic ♂",
+   "tipos": [
+    "Psychic"
+   ],
+   "sprite": "meowstic",
+   "evoType": null,
+   "prevo": "espurr",
+   "slug": "meowstic",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Meowstic"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "meowsticf",
+   "num": 678,
+   "en": "Meowstic-F",
+   "es": "Meowstic ♀",
+   "tipos": [
+    "Psychic"
+   ],
+   "sprite": "meowstic-f",
+   "evoType": null,
+   "prevo": "espurr",
+   "slug": "meowstic",
+   "legal": true,
+   "legalSupuesto": true,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "aegislash",
+   "num": 681,
+   "en": "Aegislash",
+   "es": "Aegislash",
+   "tipos": [
+    "Steel",
+    "Ghost"
+   ],
+   "sprite": "aegislash",
+   "evoType": "useItem",
+   "prevo": "doublade",
+   "slug": "aegislash",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "aromatisse",
+   "num": 683,
+   "en": "Aromatisse",
+   "es": "Aromatisse",
+   "tipos": [
+    "Fairy"
+   ],
+   "sprite": "aromatisse",
+   "evoType": "trade",
+   "prevo": "spritzee",
+   "slug": "aromatisse",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "slurpuff",
+   "num": 685,
+   "en": "Slurpuff",
+   "es": "Slurpuff",
+   "tipos": [
+    "Fairy"
+   ],
+   "sprite": "slurpuff",
+   "evoType": "trade",
+   "prevo": "swirlix",
+   "slug": "slurpuff",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "malamar",
+   "num": 687,
+   "en": "Malamar",
+   "es": "Malamar",
+   "tipos": [
+    "Dark",
+    "Psychic"
+   ],
+   "sprite": "malamar",
+   "evoType": null,
+   "prevo": "inkay",
+   "slug": "malamar",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [
+    "Mega Malamar"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "barbaracle",
+   "num": 689,
+   "en": "Barbaracle",
+   "es": "Barbaracle",
+   "tipos": [
+    "Rock",
+    "Water"
+   ],
+   "sprite": "barbaracle",
+   "evoType": null,
+   "prevo": "binacle",
+   "slug": "barbaracle",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [
+    "Mega Barbaracle"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "dragalge",
+   "num": 691,
+   "en": "Dragalge",
+   "es": "Dragalge",
+   "tipos": [
+    "Poison",
+    "Dragon"
+   ],
+   "sprite": "dragalge",
+   "evoType": null,
+   "prevo": "skrelp",
+   "slug": "dragalge",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [
+    "Mega Dragalge"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "clawitzer",
+   "num": 693,
+   "en": "Clawitzer",
+   "es": "Clawitzer",
+   "tipos": [
+    "Water"
+   ],
+   "sprite": "clawitzer",
+   "evoType": null,
+   "prevo": "clauncher",
+   "slug": "clawitzer",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "heliolisk",
+   "num": 695,
+   "en": "Heliolisk",
+   "es": "Heliolisk",
+   "tipos": [
+    "Electric",
+    "Normal"
+   ],
+   "sprite": "heliolisk",
+   "evoType": "useItem",
+   "prevo": "helioptile",
+   "slug": "heliolisk",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "tyrantrum",
+   "num": 697,
+   "en": "Tyrantrum",
+   "es": "Tyrantrum",
+   "tipos": [
+    "Rock",
+    "Dragon"
+   ],
+   "sprite": "tyrantrum",
+   "evoType": null,
+   "prevo": "tyrunt",
+   "slug": "tyrantrum",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "aurorus",
+   "num": 699,
+   "en": "Aurorus",
+   "es": "Aurorus",
+   "tipos": [
+    "Rock",
+    "Ice"
+   ],
+   "sprite": "aurorus",
+   "evoType": null,
+   "prevo": "amaura",
+   "slug": "aurorus",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "sylveon",
+   "num": 700,
+   "en": "Sylveon",
+   "es": "Sylveon",
+   "tipos": [
+    "Fairy"
+   ],
+   "sprite": "sylveon",
+   "evoType": "levelExtra",
+   "prevo": "eevee",
+   "slug": "sylveon",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Latin America Internaional Championships 2027 Gift",
+     "desde": "2026-11-20",
+     "hasta": "2026-11-22"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "hawlucha",
+   "num": 701,
+   "en": "Hawlucha",
+   "es": "Hawlucha",
+   "tipos": [
+    "Fighting",
+    "Flying"
+   ],
+   "sprite": "hawlucha",
+   "evoType": null,
+   "prevo": null,
+   "slug": "hawlucha",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Hawlucha"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "dedenne",
+   "num": 702,
+   "en": "Dedenne",
+   "es": "Dedenne",
+   "tipos": [
+    "Electric",
+    "Fairy"
+   ],
+   "sprite": "dedenne",
+   "evoType": null,
+   "prevo": null,
+   "slug": "dedenne",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "goodra",
+   "num": 706,
+   "en": "Goodra",
+   "es": "Goodra",
+   "tipos": [
+    "Dragon"
+   ],
+   "sprite": "goodra",
+   "evoType": null,
+   "prevo": "sliggoo",
+   "slug": "goodra",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "goodrahisui",
+   "num": 706,
+   "en": "Goodra-Hisui",
+   "es": "Goodra de Hisui",
+   "tipos": [
+    "Steel",
+    "Dragon"
+   ],
+   "sprite": "goodra-hisui",
+   "evoType": null,
+   "prevo": "sliggoohisui",
+   "slug": "goodra",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "klefki",
+   "num": 707,
+   "en": "Klefki",
+   "es": "Klefki",
+   "tipos": [
+    "Steel",
+    "Fairy"
+   ],
+   "sprite": "klefki",
+   "evoType": null,
+   "prevo": null,
+   "slug": "klefki",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "trevenant",
+   "num": 709,
+   "en": "Trevenant",
+   "es": "Trevenant",
+   "tipos": [
+    "Ghost",
+    "Grass"
+   ],
+   "sprite": "trevenant",
+   "evoType": "trade",
+   "prevo": "phantump",
+   "slug": "trevenant",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "gourgeist",
+   "num": 711,
+   "en": "Gourgeist",
+   "es": "Gourgeist",
+   "tipos": [
+    "Ghost",
+    "Grass"
+   ],
+   "sprite": "gourgeist",
+   "evoType": "trade",
+   "prevo": "pumpkaboo",
+   "slug": "gourgeist",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "gourgeistlarge",
+   "num": 711,
+   "en": "Gourgeist-Large",
+   "es": "Gourgeist Grande",
+   "tipos": [
+    "Ghost",
+    "Grass"
+   ],
+   "sprite": "gourgeist-large",
+   "evoType": "trade",
+   "prevo": "pumpkaboolarge",
+   "slug": "gourgeist",
+   "legal": true,
+   "legalSupuesto": true,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "gourgeistsmall",
+   "num": 711,
+   "en": "Gourgeist-Small",
+   "es": "Gourgeist Pequeño",
+   "tipos": [
+    "Ghost",
+    "Grass"
+   ],
+   "sprite": "gourgeist-small",
+   "evoType": "trade",
+   "prevo": "pumpkaboosmall",
+   "slug": "gourgeist",
+   "legal": true,
+   "legalSupuesto": true,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "gourgeistsuper",
+   "num": 711,
+   "en": "Gourgeist-Super",
+   "es": "Gourgeist Enorme",
+   "tipos": [
+    "Ghost",
+    "Grass"
+   ],
+   "sprite": "gourgeist-super",
+   "evoType": "trade",
+   "prevo": "pumpkaboosuper",
+   "slug": "gourgeist",
+   "legal": true,
+   "legalSupuesto": true,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "avalugg",
+   "num": 713,
+   "en": "Avalugg",
+   "es": "Avalugg",
+   "tipos": [
+    "Ice"
+   ],
+   "sprite": "avalugg",
+   "evoType": null,
+   "prevo": "bergmite",
+   "slug": "avalugg",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "avalugghisui",
+   "num": 713,
+   "en": "Avalugg-Hisui",
+   "es": "Avalugg de Hisui",
+   "tipos": [
+    "Ice",
+    "Rock"
+   ],
+   "sprite": "avalugg-hisui",
+   "evoType": null,
+   "prevo": "bergmite",
+   "slug": "avalugg",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "noivern",
+   "num": 715,
+   "en": "Noivern",
+   "es": "Noivern",
+   "tipos": [
+    "Flying",
+    "Dragon"
+   ],
+   "sprite": "noivern",
+   "evoType": null,
+   "prevo": "noibat",
+   "slug": "noivern",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "decidueye",
+   "num": 724,
+   "en": "Decidueye",
+   "es": "Decidueye",
+   "tipos": [
+    "Grass",
+    "Ghost"
+   ],
+   "sprite": "decidueye",
+   "evoType": null,
+   "prevo": "dartrix",
+   "slug": "decidueye",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "decidueyehisui",
+   "num": 724,
+   "en": "Decidueye-Hisui",
+   "es": "Decidueye de Hisui",
+   "tipos": [
+    "Grass",
+    "Fighting"
+   ],
+   "sprite": "decidueye-hisui",
+   "evoType": null,
+   "prevo": "dartrix",
+   "slug": "decidueye",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "incineroar",
+   "num": 727,
+   "en": "Incineroar",
+   "es": "Incineroar",
+   "tipos": [
+    "Fire",
+    "Dark"
+   ],
+   "sprite": "incineroar",
+   "evoType": null,
+   "prevo": "torracat",
+   "slug": "incineroar",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Pokémon World Championships Livestream Distribution",
+     "desde": "2026-08-28",
+     "hasta": "2026-08-30"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "primarina",
+   "num": 730,
+   "en": "Primarina",
+   "es": "Primarina",
+   "tipos": [
+    "Water",
+    "Fairy"
+   ],
+   "sprite": "primarina",
+   "evoType": null,
+   "prevo": "brionne",
+   "slug": "primarina",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "toucannon",
+   "num": 733,
+   "en": "Toucannon",
+   "es": "Toucannon",
+   "tipos": [
+    "Normal",
+    "Flying"
+   ],
+   "sprite": "toucannon",
+   "evoType": null,
+   "prevo": "trumbeak",
+   "slug": "toucannon",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "crabominable",
+   "num": 740,
+   "en": "Crabominable",
+   "es": "Crabominable",
+   "tipos": [
+    "Fighting",
+    "Ice"
+   ],
+   "sprite": "crabominable",
+   "evoType": "useItem",
+   "prevo": "crabrawler",
+   "slug": "crabominable",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Crabominable"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "lycanroc",
+   "num": 745,
+   "en": "Lycanroc",
+   "es": "Lycanroc",
+   "tipos": [
+    "Rock"
+   ],
+   "sprite": "lycanroc",
+   "evoType": null,
+   "prevo": "rockruff",
+   "slug": "lycanroc",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "lycanrocdusk",
+   "num": 745,
+   "en": "Lycanroc-Dusk",
+   "es": "Lycanroc Crepuscular",
+   "tipos": [
+    "Rock"
+   ],
+   "sprite": "lycanroc-dusk",
+   "evoType": null,
+   "prevo": "rockruffdusk",
+   "slug": "lycanroc",
+   "legal": true,
+   "legalSupuesto": true,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "lycanrocmidnight",
+   "num": 745,
+   "en": "Lycanroc-Midnight",
+   "es": "Lycanroc Nocturna",
+   "tipos": [
+    "Rock"
+   ],
+   "sprite": "lycanroc-midnight",
+   "evoType": null,
+   "prevo": "rockruff",
+   "slug": "lycanroc",
+   "legal": true,
+   "legalSupuesto": true,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "toxapex",
+   "num": 748,
+   "en": "Toxapex",
+   "es": "Toxapex",
+   "tipos": [
+    "Poison",
+    "Water"
+   ],
+   "sprite": "toxapex",
+   "evoType": null,
+   "prevo": "mareanie",
+   "slug": "toxapex",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "mudsdale",
+   "num": 750,
+   "en": "Mudsdale",
+   "es": "Mudsdale",
+   "tipos": [
+    "Ground"
+   ],
+   "sprite": "mudsdale",
+   "evoType": null,
+   "prevo": "mudbray",
+   "slug": "mudsdale",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "araquanid",
+   "num": 752,
+   "en": "Araquanid",
+   "es": "Araquanid",
+   "tipos": [
+    "Water",
+    "Bug"
+   ],
+   "sprite": "araquanid",
+   "evoType": null,
+   "prevo": "dewpider",
+   "slug": "araquanid",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "salazzle",
+   "num": 758,
+   "en": "Salazzle",
+   "es": "Salazzle",
+   "tipos": [
+    "Poison",
+    "Fire"
+   ],
+   "sprite": "salazzle",
+   "evoType": null,
+   "prevo": "salandit",
+   "slug": "salazzle",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "tsareena",
+   "num": 763,
+   "en": "Tsareena",
+   "es": "Tsareena",
+   "tipos": [
+    "Grass"
+   ],
+   "sprite": "tsareena",
+   "evoType": "levelMove",
+   "prevo": "steenee",
+   "slug": "tsareena",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "oranguru",
+   "num": 765,
+   "en": "Oranguru",
+   "es": "Oranguru",
+   "tipos": [
+    "Normal",
+    "Psychic"
+   ],
+   "sprite": "oranguru",
+   "evoType": null,
+   "prevo": null,
+   "slug": "oranguru",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "passimian",
+   "num": 766,
+   "en": "Passimian",
+   "es": "Passimian",
+   "tipos": [
+    "Fighting"
+   ],
+   "sprite": "passimian",
+   "evoType": null,
+   "prevo": null,
+   "slug": "passimian",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "golisopod",
+   "num": 768,
+   "en": "Golisopod",
+   "es": "Golisopod",
+   "tipos": [
+    "Bug",
+    "Water"
+   ],
+   "sprite": "golisopod",
+   "evoType": null,
+   "prevo": "wimpod",
+   "slug": "golisopod",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [
+    "Mega Golisopod"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-6",
+     "desde": "2026-09-09",
+     "hasta": "2026-10-07"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "mimikyu",
+   "num": 778,
+   "en": "Mimikyu",
+   "es": "Mimikyu",
+   "tipos": [
+    "Ghost",
+    "Fairy"
+   ],
+   "sprite": "mimikyu",
+   "evoType": null,
+   "prevo": null,
+   "slug": "mimikyu",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "drampa",
+   "num": 780,
+   "en": "Drampa",
+   "es": "Drampa",
+   "tipos": [
+    "Normal",
+    "Dragon"
+   ],
+   "sprite": "drampa",
+   "evoType": null,
+   "prevo": null,
+   "slug": "drampa",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Drampa"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "kommoo",
+   "num": 784,
+   "en": "Kommo-o",
+   "es": "Kommo-o",
+   "tipos": [
+    "Dragon",
+    "Fighting"
+   ],
+   "sprite": "kommoo",
+   "evoType": null,
+   "prevo": "hakamoo",
+   "slug": "kommo-o",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "rillaboom",
+   "num": 812,
+   "en": "Rillaboom",
+   "es": "Rillaboom",
+   "tipos": [
+    "Grass"
+   ],
+   "sprite": "rillaboom",
+   "evoType": null,
+   "prevo": "thwackey",
+   "slug": "rillaboom",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-6",
+     "desde": "2026-09-09",
+     "hasta": "2026-10-07"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "cinderace",
+   "num": 815,
+   "en": "Cinderace",
+   "es": "Cinderace",
+   "tipos": [
+    "Fire"
+   ],
+   "sprite": "cinderace",
+   "evoType": null,
+   "prevo": "raboot",
+   "slug": "cinderace",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-7",
+     "desde": "2026-10-07",
+     "hasta": "2026-11-04"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "inteleon",
+   "num": 818,
+   "en": "Inteleon",
+   "es": "Inteleon",
+   "tipos": [
+    "Water"
+   ],
+   "sprite": "inteleon",
+   "evoType": null,
+   "prevo": "drizzile",
+   "slug": "inteleon",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-8",
+     "desde": null,
+     "hasta": null
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "corviknight",
+   "num": 823,
+   "en": "Corviknight",
+   "es": "Corviknight",
+   "tipos": [
+    "Flying",
+    "Steel"
+   ],
+   "sprite": "corviknight",
+   "evoType": null,
+   "prevo": "corvisquire",
+   "slug": "corviknight",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "thievul",
+   "num": 828,
+   "en": "Thievul",
+   "es": "Thievul",
+   "tipos": [
+    "Dark"
+   ],
+   "sprite": "thievul",
+   "evoType": null,
+   "prevo": "nickit",
+   "slug": "thievul",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "flapple",
+   "num": 841,
+   "en": "Flapple",
+   "es": "Flapple",
+   "tipos": [
+    "Grass",
+    "Dragon"
+   ],
+   "sprite": "flapple",
+   "evoType": "useItem",
+   "prevo": "applin",
+   "slug": "flapple",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "appletun",
+   "num": 842,
+   "en": "Appletun",
+   "es": "Appletun",
+   "tipos": [
+    "Grass",
+    "Dragon"
+   ],
+   "sprite": "appletun",
+   "evoType": "useItem",
+   "prevo": "applin",
+   "slug": "appletun",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "sandaconda",
+   "num": 844,
+   "en": "Sandaconda",
+   "es": "Sandaconda",
+   "tipos": [
+    "Ground"
+   ],
+   "sprite": "sandaconda",
+   "evoType": null,
+   "prevo": "silicobra",
+   "slug": "sandaconda",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "toxtricity",
+   "num": 849,
+   "en": "Toxtricity",
+   "es": "Toxtricity",
+   "tipos": [
+    "Electric",
+    "Poison"
+   ],
+   "sprite": "toxtricity",
+   "evoType": null,
+   "prevo": "toxel",
+   "slug": "toxtricity",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "toxtricitylowkey",
+   "num": 849,
+   "en": "Toxtricity-Low-Key",
+   "es": "Toxtricity Grave",
+   "tipos": [
+    "Electric",
+    "Poison"
+   ],
+   "sprite": "toxtricity-lowkey",
+   "evoType": null,
+   "prevo": "toxel",
+   "slug": "toxtricity",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "grapploct",
+   "num": 853,
+   "en": "Grapploct",
+   "es": "Grapploct",
+   "tipos": [
+    "Fighting"
+   ],
+   "sprite": "grapploct",
+   "evoType": "levelMove",
+   "prevo": "clobbopus",
+   "slug": "grapploct",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "polteageist",
+   "num": 855,
+   "en": "Polteageist",
+   "es": "Polteageist",
+   "tipos": [
+    "Ghost"
+   ],
+   "sprite": "polteageist",
+   "evoType": "useItem",
+   "prevo": "sinistea",
+   "slug": "polteageist",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "polteageistantique",
+   "num": 855,
+   "en": "Polteageist-Antique",
+   "es": "Polteageist Genuina",
+   "tipos": [
+    "Ghost"
+   ],
+   "sprite": "polteageist-antique",
+   "evoType": "useItem",
+   "prevo": "sinisteaantique",
+   "slug": "polteageist",
+   "legal": true,
+   "legalSupuesto": true,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "hatterene",
+   "num": 858,
+   "en": "Hatterene",
+   "es": "Hatterene",
+   "tipos": [
+    "Psychic",
+    "Fairy"
+   ],
+   "sprite": "hatterene",
+   "evoType": null,
+   "prevo": "hattrem",
+   "slug": "hatterene",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "grimmsnarl",
+   "num": 861,
+   "en": "Grimmsnarl",
+   "es": "Grimmsnarl",
+   "tipos": [
+    "Dark",
+    "Fairy"
+   ],
+   "sprite": "grimmsnarl",
+   "evoType": null,
+   "prevo": "morgrem",
+   "slug": "grimmsnarl",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "perrserker",
+   "num": 863,
+   "en": "Perrserker",
+   "es": "Perrserker",
+   "tipos": [
+    "Steel"
+   ],
+   "sprite": "perrserker",
+   "evoType": null,
+   "prevo": "meowthgalar",
+   "slug": "perrserker",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "sirfetchd",
+   "num": 865,
+   "en": "Sirfetch’d",
+   "es": "Sirfetch’d",
+   "tipos": [
+    "Fighting"
+   ],
+   "sprite": "sirfetchd",
+   "evoType": "other",
+   "prevo": "farfetchdgalar",
+   "slug": "sirfetch'd",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Monthly Challenge Series October 2026 Gift",
+     "desde": "2026-10-26",
+     "hasta": null
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "mrrime",
+   "num": 866,
+   "en": "Mr. Rime",
+   "es": "Mr. Rime",
+   "tipos": [
+    "Ice",
+    "Psychic"
+   ],
+   "sprite": "mrrime",
+   "evoType": null,
+   "prevo": "mrmimegalar",
+   "slug": "mr.rime",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "runerigus",
+   "num": 867,
+   "en": "Runerigus",
+   "es": "Runerigus",
+   "tipos": [
+    "Ground",
+    "Ghost"
+   ],
+   "sprite": "runerigus",
+   "evoType": "other",
+   "prevo": "yamaskgalar",
+   "slug": "runerigus",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "alcremie",
+   "num": 869,
+   "en": "Alcremie",
+   "es": "Alcremie",
+   "tipos": [
+    "Fairy"
+   ],
+   "sprite": "alcremie",
+   "evoType": "other",
+   "prevo": "milcery",
+   "slug": "alcremie",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    },
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    },
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    },
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    },
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    },
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    },
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    },
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    },
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "falinks",
+   "num": 870,
+   "en": "Falinks",
+   "es": "Falinks",
+   "tipos": [
+    "Fighting"
+   ],
+   "sprite": "falinks",
+   "evoType": null,
+   "prevo": null,
+   "slug": "falinks",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [
+    "Mega Falinks"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "pincurchin",
+   "num": 871,
+   "en": "Pincurchin",
+   "es": "Pincurchin",
+   "tipos": [
+    "Electric"
+   ],
+   "sprite": "pincurchin",
+   "evoType": null,
+   "prevo": null,
+   "slug": "pincurchin",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "indeedee",
+   "num": 876,
+   "en": "Indeedee",
+   "es": "Indeedee ♂",
+   "tipos": [
+    "Psychic",
+    "Normal"
+   ],
+   "sprite": "indeedee",
+   "evoType": null,
+   "prevo": null,
+   "slug": "indeedee",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "indeedeef",
+   "num": 876,
+   "en": "Indeedee-F",
+   "es": "Indeedee ♀",
+   "tipos": [
+    "Psychic",
+    "Normal"
+   ],
+   "sprite": "indeedee-f",
+   "evoType": null,
+   "prevo": null,
+   "slug": "indeedee",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Monthly Challenge Series September 2026 Distribution",
+     "desde": "2026-09-21",
+     "hasta": null
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "morpeko",
+   "num": 877,
+   "en": "Morpeko",
+   "es": "Morpeko",
+   "tipos": [
+    "Electric",
+    "Dark"
+   ],
+   "sprite": "morpeko",
+   "evoType": null,
+   "prevo": null,
+   "slug": "morpeko",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "dragapult",
+   "num": 887,
+   "en": "Dragapult",
+   "es": "Dragapult",
+   "tipos": [
+    "Dragon",
+    "Ghost"
+   ],
+   "sprite": "dragapult",
+   "evoType": null,
+   "prevo": "drakloak",
+   "slug": "dragapult",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "regieleki",
+   "num": 894,
+   "en": "Regieleki",
+   "es": "Regieleki",
+   "tipos": [
+    "Electric"
+   ],
+   "sprite": "regieleki",
+   "evoType": null,
+   "prevo": null,
+   "slug": "regieleki",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "especial",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "regidrago",
+   "num": 895,
+   "en": "Regidrago",
+   "es": "Regidrago",
+   "tipos": [
+    "Dragon"
+   ],
+   "sprite": "regidrago",
+   "evoType": null,
+   "prevo": null,
+   "slug": "regidrago",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "especial",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "wyrdeer",
+   "num": 899,
+   "en": "Wyrdeer",
+   "es": "Wyrdeer",
+   "tipos": [
+    "Normal",
+    "Psychic"
+   ],
+   "sprite": "wyrdeer",
+   "evoType": "other",
+   "prevo": "stantler",
+   "slug": "wyrdeer",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "kleavor",
+   "num": 900,
+   "en": "Kleavor",
+   "es": "Kleavor",
+   "tipos": [
+    "Bug",
+    "Rock"
+   ],
+   "sprite": "kleavor",
+   "evoType": "useItem",
+   "prevo": "scyther",
+   "slug": "kleavor",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "basculegion",
+   "num": 902,
+   "en": "Basculegion",
+   "es": "Basculegion ♂",
+   "tipos": [
+    "Water",
+    "Ghost"
+   ],
+   "sprite": "basculegion",
+   "evoType": "other",
+   "prevo": "basculinwhitestriped",
+   "slug": "basculegion",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Global Challenge 2027 II Gift",
+     "desde": "2026-11-02",
+     "hasta": null
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "basculegionf",
+   "num": 902,
+   "en": "Basculegion-F",
+   "es": "Basculegion ♀",
+   "tipos": [
+    "Water",
+    "Ghost"
+   ],
+   "sprite": "basculegion-f",
+   "evoType": "other",
+   "prevo": "basculinwhitestriped",
+   "slug": "basculegion",
+   "legal": true,
+   "legalSupuesto": true,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "sneasler",
+   "num": 903,
+   "en": "Sneasler",
+   "es": "Sneasler",
+   "tipos": [
+    "Fighting",
+    "Poison"
+   ],
+   "sprite": "sneasler",
+   "evoType": "levelHold",
+   "prevo": "sneaselhisui",
+   "slug": "sneasler",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "overqwil",
+   "num": 904,
+   "en": "Overqwil",
+   "es": "Overqwil",
+   "tipos": [
+    "Dark",
+    "Poison"
+   ],
+   "sprite": "overqwil",
+   "evoType": "other",
+   "prevo": "qwilfishhisui",
+   "slug": "overqwil",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "meowscarada",
+   "num": 908,
+   "en": "Meowscarada",
+   "es": "Meowscarada",
+   "tipos": [
+    "Grass",
+    "Dark"
+   ],
+   "sprite": "meowscarada",
+   "evoType": null,
+   "prevo": "floragato",
+   "slug": "meowscarada",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "skeledirge",
+   "num": 911,
+   "en": "Skeledirge",
+   "es": "Skeledirge",
+   "tipos": [
+    "Fire",
+    "Ghost"
+   ],
+   "sprite": "skeledirge",
+   "evoType": null,
+   "prevo": "crocalor",
+   "slug": "skeledirge",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "quaquaval",
+   "num": 914,
+   "en": "Quaquaval",
+   "es": "Quaquaval",
+   "tipos": [
+    "Water",
+    "Fighting"
+   ],
+   "sprite": "quaquaval",
+   "evoType": null,
+   "prevo": "quaxwell",
+   "slug": "quaquaval",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "pawmot",
+   "num": 923,
+   "en": "Pawmot",
+   "es": "Pawmot",
+   "tipos": [
+    "Electric",
+    "Fighting"
+   ],
+   "sprite": "pawmot",
+   "evoType": "other",
+   "prevo": "pawmo",
+   "slug": "pawmot",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Monthly Challenge Series November 2026 Gift",
+     "desde": "2026-11-23",
+     "hasta": null
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "maushold",
+   "num": 925,
+   "en": "Maushold",
+   "es": "Maushold",
+   "tipos": [
+    "Normal"
+   ],
+   "sprite": "maushold",
+   "evoType": null,
+   "prevo": "tandemaus",
+   "slug": "maushold",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "mausholdfour",
+   "num": 925,
+   "en": "Maushold-Four",
+   "es": "Maushold familia de cuatro",
+   "tipos": [
+    "Normal"
+   ],
+   "sprite": "maushold-four",
+   "evoType": null,
+   "prevo": "tandemaus",
+   "slug": "maushold",
+   "legal": true,
+   "legalSupuesto": true,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "arboliva",
+   "num": 930,
+   "en": "Arboliva",
+   "es": "Arboliva",
+   "tipos": [
+    "Grass",
+    "Normal"
+   ],
+   "sprite": "arboliva",
+   "evoType": null,
+   "prevo": "dolliv",
+   "slug": "arboliva",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "squawkabilly",
+   "num": 931,
+   "en": "Squawkabilly",
+   "es": "Squawkabilly",
+   "tipos": [
+    "Normal",
+    "Flying"
+   ],
+   "sprite": "squawkabilly",
+   "evoType": null,
+   "prevo": null,
+   "slug": "squawkabilly",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "squawkabillyblue",
+   "num": 931,
+   "en": "Squawkabilly-Blue",
+   "es": "Squawkabilly plumaje azul",
+   "tipos": [
+    "Normal",
+    "Flying"
+   ],
+   "sprite": "squawkabilly-blue",
+   "evoType": null,
+   "prevo": null,
+   "slug": "squawkabilly",
+   "legal": true,
+   "legalSupuesto": true,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "squawkabillywhite",
+   "num": 931,
+   "en": "Squawkabilly-White",
+   "es": "Squawkabilly plumaje blanco",
+   "tipos": [
+    "Normal",
+    "Flying"
+   ],
+   "sprite": "squawkabilly-white",
+   "evoType": null,
+   "prevo": null,
+   "slug": "squawkabilly",
+   "legal": true,
+   "legalSupuesto": true,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "squawkabillyyellow",
+   "num": 931,
+   "en": "Squawkabilly-Yellow",
+   "es": "Squawkabilly plumaje amarillo",
+   "tipos": [
+    "Normal",
+    "Flying"
+   ],
+   "sprite": "squawkabilly-yellow",
+   "evoType": null,
+   "prevo": null,
+   "slug": "squawkabilly",
+   "legal": true,
+   "legalSupuesto": true,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "garganacl",
+   "num": 934,
+   "en": "Garganacl",
+   "es": "Garganacl",
+   "tipos": [
+    "Rock"
+   ],
+   "sprite": "garganacl",
+   "evoType": null,
+   "prevo": "naclstack",
+   "slug": "garganacl",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "armarouge",
+   "num": 936,
+   "en": "Armarouge",
+   "es": "Armarouge",
+   "tipos": [
+    "Fire",
+    "Psychic"
+   ],
+   "sprite": "armarouge",
+   "evoType": "useItem",
+   "prevo": "charcadet",
+   "slug": "armarouge",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "ceruledge",
+   "num": 937,
+   "en": "Ceruledge",
+   "es": "Ceruledge",
+   "tipos": [
+    "Fire",
+    "Ghost"
+   ],
+   "sprite": "ceruledge",
+   "evoType": "useItem",
+   "prevo": "charcadet",
+   "slug": "ceruledge",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "bellibolt",
+   "num": 939,
+   "en": "Bellibolt",
+   "es": "Bellibolt",
+   "tipos": [
+    "Electric"
+   ],
+   "sprite": "bellibolt",
+   "evoType": "useItem",
+   "prevo": "tadbulb",
+   "slug": "bellibolt",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "mabosstiff",
+   "num": 943,
+   "en": "Mabosstiff",
+   "es": "Mabosstiff",
+   "tipos": [
+    "Dark"
+   ],
+   "sprite": "mabosstiff",
+   "evoType": null,
+   "prevo": "maschiff",
+   "slug": "mabosstiff",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "grafaiai",
+   "num": 945,
+   "en": "Grafaiai",
+   "es": "Grafaiai",
+   "tipos": [
+    "Poison",
+    "Normal"
+   ],
+   "sprite": "grafaiai",
+   "evoType": null,
+   "prevo": "shroodle",
+   "slug": "grafaiai",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "scovillain",
+   "num": 952,
+   "en": "Scovillain",
+   "es": "Scovillain",
+   "tipos": [
+    "Grass",
+    "Fire"
+   ],
+   "sprite": "scovillain",
+   "evoType": "useItem",
+   "prevo": "capsakid",
+   "slug": "scovillain",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Scovillain"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "espathra",
+   "num": 956,
+   "en": "Espathra",
+   "es": "Espathra",
+   "tipos": [
+    "Psychic"
+   ],
+   "sprite": "espathra",
+   "evoType": null,
+   "prevo": "flittle",
+   "slug": "espathra",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "tinkaton",
+   "num": 959,
+   "en": "Tinkaton",
+   "es": "Tinkaton",
+   "tipos": [
+    "Fairy",
+    "Steel"
+   ],
+   "sprite": "tinkaton",
+   "evoType": null,
+   "prevo": "tinkatuff",
+   "slug": "tinkaton",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "palafin",
+   "num": 964,
+   "en": "Palafin",
+   "es": "Palafin",
+   "tipos": [
+    "Water"
+   ],
+   "sprite": "palafin",
+   "evoType": null,
+   "prevo": "finizen",
+   "slug": "palafin",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "orthworm",
+   "num": 968,
+   "en": "Orthworm",
+   "es": "Orthworm",
+   "tipos": [
+    "Steel"
+   ],
+   "sprite": "orthworm",
+   "evoType": null,
+   "prevo": null,
+   "slug": "orthworm",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "glimmora",
+   "num": 970,
+   "en": "Glimmora",
+   "es": "Glimmora",
+   "tipos": [
+    "Rock",
+    "Poison"
+   ],
+   "sprite": "glimmora",
+   "evoType": null,
+   "prevo": "glimmet",
+   "slug": "glimmora",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [
+    "Mega Glimmora"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "houndstone",
+   "num": 972,
+   "en": "Houndstone",
+   "es": "Houndstone",
+   "tipos": [
+    "Ghost"
+   ],
+   "sprite": "houndstone",
+   "evoType": null,
+   "prevo": "greavard",
+   "slug": "houndstone",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "flamigo",
+   "num": 973,
+   "en": "Flamigo",
+   "es": "Flamigo",
+   "tipos": [
+    "Flying",
+    "Fighting"
+   ],
+   "sprite": "flamigo",
+   "evoType": null,
+   "prevo": null,
+   "slug": "flamigo",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "dondozo",
+   "num": 977,
+   "en": "Dondozo",
+   "es": "Dondozo",
+   "tipos": [
+    "Water"
+   ],
+   "sprite": "dondozo",
+   "evoType": null,
+   "prevo": null,
+   "slug": "dondozo",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "tatsugiri",
+   "num": 978,
+   "en": "Tatsugiri",
+   "es": "Tatsugiri",
+   "tipos": [
+    "Dragon",
+    "Water"
+   ],
+   "sprite": "tatsugiri",
+   "evoType": null,
+   "prevo": null,
+   "slug": "tatsugiri",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [
+    "Mega Tatsugiri"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-9",
+     "desde": "2026-12-02",
+     "hasta": null
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "tatsugiridroopy",
+   "num": 978,
+   "en": "Tatsugiri-Droopy",
+   "es": "Tatsugiri Lánguida",
+   "tipos": [
+    "Dragon",
+    "Water"
+   ],
+   "sprite": "tatsugiri-droopy",
+   "evoType": null,
+   "prevo": null,
+   "slug": "tatsugiri",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "tatsugiristretchy",
+   "num": 978,
+   "en": "Tatsugiri-Stretchy",
+   "es": "Tatsugiri Estirada",
+   "tipos": [
+    "Dragon",
+    "Water"
+   ],
+   "sprite": "tatsugiri-stretchy",
+   "evoType": null,
+   "prevo": null,
+   "slug": "tatsugiri",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-D",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "annihilape",
+   "num": 979,
+   "en": "Annihilape",
+   "es": "Annihilape",
+   "tipos": [
+    "Fighting",
+    "Ghost"
+   ],
+   "sprite": "annihilape",
+   "evoType": "other",
+   "prevo": "primeape",
+   "slug": "annihilape",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "farigiraf",
+   "num": 981,
+   "en": "Farigiraf",
+   "es": "Farigiraf",
+   "tipos": [
+    "Normal",
+    "Psychic"
+   ],
+   "sprite": "farigiraf",
+   "evoType": "levelMove",
+   "prevo": "girafarig",
+   "slug": "farigiraf",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "kingambit",
+   "num": 983,
+   "en": "Kingambit",
+   "es": "Kingambit",
+   "tipos": [
+    "Dark",
+    "Steel"
+   ],
+   "sprite": "kingambit",
+   "evoType": "other",
+   "prevo": "bisharp",
+   "slug": "kingambit",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "baxcalibur",
+   "num": 998,
+   "en": "Baxcalibur",
+   "es": "Baxcalibur",
+   "tipos": [
+    "Dragon",
+    "Ice"
+   ],
+   "sprite": "baxcalibur",
+   "evoType": null,
+   "prevo": "arctibax",
+   "slug": "baxcalibur",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-C",
+   "megas": [
+    "Mega Baxcalibur"
+   ],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Battle Pass Season M-7",
+     "desde": "2026-10-07",
+     "hasta": "2026-11-04"
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "gholdengo",
+   "num": 1000,
+   "en": "Gholdengo",
+   "es": "Gholdengo",
+   "tipos": [
+    "Steel",
+    "Ghost"
+   ],
+   "sprite": "gholdengo",
+   "evoType": "other",
+   "prevo": "gimmighoul",
+   "slug": "gholdengo",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-B",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "sinistcha",
+   "num": 1013,
+   "en": "Sinistcha",
+   "es": "Sinistcha",
+   "tipos": [
+    "Grass",
+    "Ghost"
+   ],
+   "sprite": "sinistcha",
+   "evoType": "useItem",
+   "prevo": "poltchageist",
+   "slug": "sinistcha",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "sinistchamasterpiece",
+   "num": 1013,
+   "en": "Sinistcha-Masterpiece",
+   "es": "Sinistcha Exquisita",
+   "tipos": [
+    "Grass",
+    "Ghost"
+   ],
+   "sprite": "sinistcha-masterpiece",
+   "evoType": "useItem",
+   "prevo": "poltchageistartisan",
+   "slug": "sinistcha",
+   "legal": true,
+   "legalSupuesto": true,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  },
+  {
+   "id": "archaludon",
+   "num": 1018,
+   "en": "Archaludon",
+   "es": "Archaludon",
+   "tipos": [
+    "Steel",
+    "Dragon"
+   ],
+   "sprite": "archaludon",
+   "evoType": "useItem",
+   "prevo": "duraludon",
+   "slug": "archaludon",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [
+    {
+     "evento": "Global Challenge 2027 I Gift",
+     "desde": "2026-09-30",
+     "hasta": null
+    }
+   ],
+   "soloTransferencia": false
+  },
+  {
+   "id": "hydrapple",
+   "num": 1019,
+   "en": "Hydrapple",
+   "es": "Hydrapple",
+   "tipos": [
+    "Grass",
+    "Dragon"
+   ],
+   "sprite": "hydrapple",
+   "evoType": "levelMove",
+   "prevo": "dipplin",
+   "slug": "hydrapple",
+   "legal": true,
+   "legalSupuesto": false,
+   "legalDesde": "M-A",
+   "megas": [],
+   "ranch": [
+    {
+     "roster": "Regular Roster M-D",
+     "tipo": "normal",
+     "hasta": "2027-03-03"
+    }
+   ],
+   "regalos": [],
+   "soloTransferencia": false
+  }
+ ]
+}
