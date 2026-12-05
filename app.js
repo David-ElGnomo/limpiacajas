@@ -8,7 +8,7 @@ const MUESTRA_PEQUENA = 200; // equipos
 
 const S = {
   champions: null, purpura: {}, uso: null, porId: new Map(), indice: [],
-  caja: [], filtroCaja: 'todos', filtroTodos: 'todos',
+  caja: [], filtroCaja: 'todos', filtroTodos: 'todos', abiertos: new Set(),
 };
 const $ = sel => document.querySelector(sel);
 
@@ -264,7 +264,20 @@ function pintarCaja() {
     : '';
   $('#caja-vacia').hidden = items.length > 0;
 
-  const visibles = items.filter(({ r }) => S.filtroCaja === 'todos' || r.filtro === S.filtroCaja);
+  const q = normalizar($('#buscar-caja').value.trim());
+  const orden = $('#orden-caja').value;
+  const visibles = items
+    .filter(({ r }) => S.filtroCaja === 'todos' || r.filtro === S.filtroCaja)
+    .filter(({ e }) => !q || S.indice.find(it => it.p.id === e.id)?.clave.includes(q));
+  const nombreDe = it => S.porId.get(it.e.id).es;
+  const ordenes = {
+    veredicto: (a, b) => ORDEN_FILTRO[a.r.filtro] - ORDEN_FILTRO[b.r.filtro] || nombreDe(a).localeCompare(nombreDe(b), 'es'),
+    nombre: (a, b) => nombreDe(a).localeCompare(nombreDe(b), 'es'),
+    uso: (a, b) => (infoUso(b.e.id).max ?? -1) - (infoUso(a.e.id).max ?? -1),
+    recientes: () => 0, // la caja ya está guardada de más nuevo a más viejo
+  };
+  visibles.sort(ordenes[orden] || ordenes.veredicto);
+
   $('#lista-caja').replaceChildren(...visibles.map(({ e, r }) => {
     const p = S.porId.get(e.id);
     const li = tpl.content.firstElementChild.cloneNode(true);
@@ -281,16 +294,83 @@ function pintarCaja() {
       s.title = sitio === 'Champions' ? 'Puede volver a salir en los lotes al azar del Roster Ranch' : 'Se consigue de forma permanente en Pokémon Púrpura';
       ver.after(s);
     }
-    pintarRazones(li.querySelector('.razones'), r.razones);
+    pintarPrincipalYDetalles(li, r.razones, e.uid);
     for (const cb of li.querySelectorAll('input[data-marca]')) {
       cb.checked = !!e[cb.dataset.marca];
       cb.onchange = () => { e[cb.dataset.marca] = cb.checked; guardarCaja(); pintarCaja(); };
     }
-    li.querySelector('.quitar').onclick = () => {
-      S.caja = S.caja.filter(x => x !== e); guardarCaja(); pintarCaja(); pintarTodos();
-    };
+    li.querySelector('.quitar').onclick = () => quitar(e);
     return li;
   }));
+  if (items.length && !visibles.length) {
+    const li = document.createElement('li');
+    li.className = 'nota';
+    li.textContent = 'Ninguno coincide con el filtro o la búsqueda.';
+    $('#lista-caja').append(li);
+  }
+}
+
+const ORDEN_FILTRO = { soltar: 0, home: 1, prescindible: 2, pensar: 3, guardar: 4 };
+
+/** Primera razón a la vista; el resto, dentro de "Detalles" (recuerda cuáles abriste). */
+function pintarPrincipalYDetalles(li, razones, clave) {
+  const [primera, ...resto] = razones;
+  const p = li.querySelector('.principal');
+  p.textContent = primera?.t || '';
+  if (primera?.cls) p.classList.add(primera.cls);
+  const det = li.querySelector('.mas');
+  pintarRazones(det.querySelector('.razones'), resto);
+  det.open = S.abiertos.has(clave);
+  det.ontoggle = () => (det.open ? S.abiertos.add(clave) : S.abiertos.delete(clave));
+}
+
+/* Quitar con opción de deshacer */
+let temporizadorAviso;
+function quitar(e) {
+  const pos = S.caja.indexOf(e);
+  S.caja.splice(pos, 1);
+  guardarCaja(); pintarCaja(); pintarTodos();
+  const aviso = $('#aviso');
+  aviso.querySelector('span').textContent = `${S.porId.get(e.id).es} quitado de la caja.`;
+  aviso.querySelector('button').hidden = false;
+  aviso.querySelector('button').onclick = () => {
+    S.caja.splice(Math.min(pos, S.caja.length), 0, e);
+    guardarCaja(); pintarCaja(); pintarTodos();
+    aviso.hidden = true;
+  };
+  mostrarAviso();
+}
+function mostrarAviso(texto) {
+  const aviso = $('#aviso');
+  if (texto) { aviso.querySelector('span').textContent = texto; aviso.querySelector('button').hidden = true; }
+  aviso.hidden = false;
+  clearTimeout(temporizadorAviso);
+  temporizadorAviso = setTimeout(() => { aviso.hidden = true; }, 7000);
+}
+
+/* Añadir varios pegando una lista de nombres */
+function montarVarios() {
+  const exactos = new Map();
+  for (const { p } of S.indice) {
+    for (const n of [p.es, p.en, p.id]) exactos.set(normalizar(n).replace(/[^a-z0-9♀♂]/g, ''), p);
+  }
+  $('#varios-anadir').onclick = () => {
+    const trozos = $('#varios-texto').value.split(/[,;\n]+/).map(t => t.trim()).filter(Boolean);
+    const nuevos = [], fallos = [];
+    for (const t of trozos) {
+      const clave = normalizar(t).replace(/[^a-z0-9♀♂]/g, '');
+      const p = exactos.get(clave) || (buscar(t, 2).length === 1 ? buscar(t, 1)[0] : null);
+      if (p) nuevos.push(p); else fallos.push(t);
+    }
+    for (const p of nuevos.reverse()) {
+      S.caja.unshift({ uid: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), id: p.id,
+        visitante: false, shiny: false, regalo: false, entrenado: false });
+    }
+    guardarCaja(); pintarCaja(); pintarTodos();
+    $('#varios-resultado').textContent = `Añadidos: ${nuevos.length}.` +
+      (fallos.length ? ` No reconocidos (añádelos con el buscador): ${fallos.join(', ')}.` : '');
+    $('#varios-texto').value = fallos.join(', ');
+  };
 }
 
 /* ---------- autocompletado ---------- */
@@ -410,10 +490,17 @@ function pintarTodos() {
     titulo.append(nombre, et);
     const t = tengo.get(p.id);
     if (t) { const s = document.createElement('span'); s.className = 'tengo'; s.textContent = `En tu caja ×${t}`; titulo.append(s); }
+    // A la vista: cómo se consigue en Púrpura y el uso en torneos; el resto, en "Detalles"
+    const todas = lineas.concat(lineasUso(u));
+    const vista = todas.filter(l => l.t.startsWith('Púrpura') || l.t.startsWith('Uso en torneos'));
     const ul = document.createElement('ul');
     ul.className = 'razones';
-    pintarRazones(ul, lineas.concat(lineasUso(u)));
-    cuerpo.append(titulo, ul);
+    pintarRazones(ul, vista);
+    const det = document.createElement('details');
+    det.className = 'mas';
+    det.innerHTML = '<summary>Detalles</summary><ul class="razones"></ul>';
+    pintarRazones(det.querySelector('ul'), todas.filter(l => !vista.includes(l)));
+    cuerpo.append(titulo, ul, det);
     li.append(img, cuerpo);
     return li;
   }));
@@ -452,7 +539,10 @@ function pintarAjustes() {
 
   $('#enlace').onclick = async () => {
     if (!S.caja.length) { alert('Tu caja está vacía.'); return; }
-    const url = location.origin + location.pathname + '#caja=' + codificarCaja(S.caja);
+    // Desde la copia local del PC, el enlace apunta a la web publicada (si no, no abriría en el móvil)
+    const local = ['localhost', '127.0.0.1'].includes(location.hostname);
+    const base = local ? 'https://david-elgnomo.github.io/limpiacajas/' : location.origin + location.pathname;
+    const url = base + '#caja=' + codificarCaja(S.caja);
     try {
       if (navigator.share) { await navigator.share({ title: 'Mi caja de Limpiacajas', url }); return; }
       await navigator.clipboard.writeText(url);
@@ -511,7 +601,12 @@ function montarPestanas() {
   cargarCaja();
   cajaDesdeEnlace();
   montarAutocompletado();
+  montarVarios();
   $('#buscar-todos').oninput = pintarTodos;
+  $('#buscar-caja').oninput = pintarCaja;
+  const orden = $('#orden-caja');
+  orden.value = localStorage.getItem(CLAVE + '.orden') || 'veredicto';
+  orden.onchange = () => { localStorage.setItem(CLAVE + '.orden', orden.value); pintarCaja(); };
   pintarCaja();
   pintarTodos();
   pintarAjustes();

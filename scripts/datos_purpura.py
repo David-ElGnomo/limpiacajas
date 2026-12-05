@@ -27,6 +27,11 @@ FORMAS_MANUAL = {
     "lycanrocdusk": ("facil", "Salvaje en la Provincia Norte (Zona 1)"),
     "lycanrocmidnight": ("facil", "Salvaje: Cueva Alfornada, Área Cero, Pasaje Dalizapa, Montaña Glaseado, Provincia Norte (Zona 1)"),
     "sinistchamasterpiece": ("no", "Requiere el DLC (El tesoro oculto del Área Cero)"),
+    # Comprobado en la Pokédex SV de Serebii (notas de forma)
+    **{f"rotom{f}": ("facil", "Captura Rotom (Provincia Este/Oeste, Zona 2) y cambia su forma con el Catálogo Rotom")
+       for f in ("heat", "wash", "frost", "fan", "mow")},
+    "toxtricitylowkey": ("facil", "Toxtricity salvaje en la Cueva Alfornada; al evolucionar, la forma depende de la naturaleza"),
+    "polteageistantique": ("facil", "Evoluciona de un Sinistea genuino (raro en estado salvaje) con la Tetera Rota"),
     "floetteeternal": ("no", "Floette de flor eterna: solo de evento"),
 }
 # Formas que salen con la especie en Púrpura (comprobado): no hace falta marcarlas "sin verificar"

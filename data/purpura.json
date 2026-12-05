@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T19:58:29",
+ "generado": "2026-12-05T20:16:59",
  "juego": "Pokémon Púrpura (sin DLC)",
  "fuente": "Serebii.net (pokedex-sv) + reglas manuales para formas",
  "pokemon": {
@@ -2666,58 +2666,28 @@
   },
   "rotomfan": {
    "nivel": "facil",
-   "como": "Provincia Este Zona 2, Provincia Oeste Zona 2; Incursiones Teracristal 4★/5★",
-   "fuente": "Serebii",
-   "serebii": [
-    "East Province Area Two , West Province Area Two",
-    "Tera Raid Battles: 4 Star Raid Battles , 5 Star Raid Battles",
-    "Map"
-   ],
-   "revisar": true
+   "como": "Captura Rotom (Provincia Este/Oeste, Zona 2) y cambia su forma con el Catálogo Rotom",
+   "fuente": "regla manual"
   },
   "rotomfrost": {
    "nivel": "facil",
-   "como": "Provincia Este Zona 2, Provincia Oeste Zona 2; Incursiones Teracristal 4★/5★",
-   "fuente": "Serebii",
-   "serebii": [
-    "East Province Area Two , West Province Area Two",
-    "Tera Raid Battles: 4 Star Raid Battles , 5 Star Raid Battles",
-    "Map"
-   ],
-   "revisar": true
+   "como": "Captura Rotom (Provincia Este/Oeste, Zona 2) y cambia su forma con el Catálogo Rotom",
+   "fuente": "regla manual"
   },
   "rotomheat": {
    "nivel": "facil",
-   "como": "Provincia Este Zona 2, Provincia Oeste Zona 2; Incursiones Teracristal 4★/5★",
-   "fuente": "Serebii",
-   "serebii": [
-    "East Province Area Two , West Province Area Two",
-    "Tera Raid Battles: 4 Star Raid Battles , 5 Star Raid Battles",
-    "Map"
-   ],
-   "revisar": true
+   "como": "Captura Rotom (Provincia Este/Oeste, Zona 2) y cambia su forma con el Catálogo Rotom",
+   "fuente": "regla manual"
   },
   "rotommow": {
    "nivel": "facil",
-   "como": "Provincia Este Zona 2, Provincia Oeste Zona 2; Incursiones Teracristal 4★/5★",
-   "fuente": "Serebii",
-   "serebii": [
-    "East Province Area Two , West Province Area Two",
-    "Tera Raid Battles: 4 Star Raid Battles , 5 Star Raid Battles",
-    "Map"
-   ],
-   "revisar": true
+   "como": "Captura Rotom (Provincia Este/Oeste, Zona 2) y cambia su forma con el Catálogo Rotom",
+   "fuente": "regla manual"
   },
   "rotomwash": {
    "nivel": "facil",
-   "como": "Provincia Este Zona 2, Provincia Oeste Zona 2; Incursiones Teracristal 4★/5★",
-   "fuente": "Serebii",
-   "serebii": [
-    "East Province Area Two , West Province Area Two",
-    "Tera Raid Battles: 4 Star Raid Battles , 5 Star Raid Battles",
-    "Map"
-   ],
-   "revisar": true
+   "como": "Captura Rotom (Provincia Este/Oeste, Zona 2) y cambia su forma con el Catálogo Rotom",
+   "fuente": "regla manual"
   },
   "heatran": {
    "nivel": "no",
@@ -4124,16 +4094,8 @@
   },
   "toxtricitylowkey": {
    "nivel": "facil",
-   "como": "Cueva Alfornada; Incursiones Teracristal 5★",
-   "fuente": "Serebii",
-   "serebii": [
-    "Alfornada Cavern",
-    "Tera Raid Battles: 5 Star Raid Battles",
-    "Map",
-    "Paldea Wild Spawn Biomes",
-    "Mountain, Cave"
-   ],
-   "revisar": true
+   "como": "Toxtricity salvaje en la Cueva Alfornada; al evolucionar, la forma depende de la naturaleza",
+   "fuente": "regla manual"
   },
   "grapploct": {
    "nivel": "no",
@@ -4152,13 +4114,8 @@
   },
   "polteageistantique": {
    "nivel": "facil",
-   "como": "Evoluciona de Sinistea (Provincia Este Zona 3, Provincia Sur Zona 6; Incursiones Teracristal 2★); Incursiones Teracristal 4★/5★",
-   "fuente": "Serebii",
-   "serebii": [
-    "Evolve Sinistea",
-    "Tera Raid Battles: 4 Star Raid Battles , 5 Star Raid Battles"
-   ],
-   "revisar": true
+   "como": "Evoluciona de un Sinistea genuino (raro en estado salvaje) con la Tetera Rota",
+   "fuente": "regla manual"
   },
   "hatterene": {
    "nivel": "facil",

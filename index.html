@@ -6,7 +6,7 @@
 <title>Limpiacajas · Pokémon Champions</title>
 <meta name="theme-color" content="#4b3fb8">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📦</text></svg>">
-<link rel="stylesheet" href="estilos.css?v=5">
+<link rel="stylesheet" href="estilos.css?v=7">
 </head>
 <body>
 <header class="cabecera">
@@ -28,8 +28,23 @@
       <input id="buscar-anadir" type="search" autocomplete="off" placeholder="Añadir Pokémon a la caja…" aria-label="Añadir Pokémon">
       <ul id="sugerencias" class="sugerencias" hidden></ul>
     </div>
+    <details id="varios" class="varios">
+      <summary>Añadir varios de golpe</summary>
+      <textarea id="varios-texto" rows="4" placeholder="Escribe o pega nombres separados por comas o en líneas: Garchomp, Sylveon, Kingambit…"></textarea>
+      <button id="varios-anadir">Añadir a la caja</button>
+      <p id="varios-resultado" class="nota"></p>
+    </details>
     <div id="resumen" class="resumen"></div>
     <div id="filtros-caja" class="chips"></div>
+    <div class="herramientas">
+      <input id="buscar-caja" type="search" placeholder="Buscar en mi caja…" aria-label="Buscar en mi caja">
+      <select id="orden-caja" aria-label="Ordenar">
+        <option value="veredicto">Por veredicto</option>
+        <option value="recientes">Últimos añadidos</option>
+        <option value="nombre">Por nombre</option>
+        <option value="uso">Por uso</option>
+      </select>
+    </div>
     <ul id="lista-caja" class="tarjetas"></ul>
     <p id="caja-vacia" class="vacio" hidden>
       Tu caja está vacía. Escribe el nombre de un Pokémon arriba para añadirlo.<br>
@@ -69,12 +84,15 @@
   </section>
 </main>
 
+<div id="aviso" class="aviso-flotante" role="status" hidden><span></span><button type="button">Deshacer</button></div>
+
 <template id="tpl-tarjeta-caja">
   <li class="tarjeta">
     <img class="sprite" alt="" loading="lazy">
     <div class="cuerpo">
       <div class="titulo"><span class="nombre"></span><span class="veredicto"></span></div>
-      <ul class="razones"></ul>
+      <p class="principal"></p>
+      <details class="mas"><summary>Detalles</summary><ul class="razones"></ul></details>
       <div class="marcas">
         <label><input type="checkbox" data-marca="visitante"> HOME</label>
         <label><input type="checkbox" data-marca="shiny"> Shiny</label>
@@ -86,6 +104,6 @@
   </li>
 </template>
 
-<script src="app.js?v=5"></script>
+<script src="app.js?v=7"></script>
 </body>
 </html>

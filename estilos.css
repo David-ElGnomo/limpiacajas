@@ -112,6 +112,37 @@ b.v-soltar, b.v-home, b.v-pensar, b.v-guardar { padding: 1px 6px; border-radius:
 .quitar:hover { background: var(--guardar-bg); color: var(--guardar); }
 .tengo { font-size: 12px; color: var(--marca); font-weight: 600; }
 
+.principal { margin: 6px 0 0; font-size: 13.5px; }
+.principal.aviso { color: var(--pensar); }
+.mas { margin-top: 4px; font-size: 13px; }
+.mas summary { cursor: pointer; color: var(--marca); font-weight: 600; width: fit-content; }
+.mas .razones { margin-top: 4px; }
+
+.herramientas { display: flex; gap: 8px; margin: 0 0 10px; }
+.herramientas input { flex: 1; padding: 8px 12px; }
+select {
+  font: inherit; color: inherit; background: var(--panel); border: 1px solid var(--borde);
+  border-radius: var(--radio); padding: 8px 10px;
+}
+.varios { margin: 8px 0 0; font-size: 14px; }
+.varios summary { cursor: pointer; color: var(--marca); font-weight: 600; width: fit-content; }
+.varios textarea {
+  width: 100%; margin: 8px 0; padding: 10px; border-radius: var(--radio); font: inherit; color: inherit;
+  border: 1px solid var(--borde); background: var(--panel); resize: vertical;
+}
+.varios button, .aviso-flotante button {
+  border: 0; background: var(--marca); color: #fff; padding: 8px 14px; border-radius: var(--radio);
+  cursor: pointer; font-weight: 600;
+}
+.aviso-flotante {
+  position: fixed; left: 0; right: 0; bottom: 16px; margin: 0 auto; z-index: 20;
+  width: fit-content; max-width: calc(100% - 24px);
+  display: flex; align-items: center; gap: 12px;
+  background: var(--texto); color: var(--fondo); padding: 10px 12px 10px 16px; border-radius: var(--radio);
+  box-shadow: 0 8px 24px rgba(0,0,0,.25); font-size: 14px;
+}
+.aviso-flotante[hidden] { display: none; }
+
 .botones { display: flex; flex-wrap: wrap; gap: 8px; }
 .botones button, label.boton {
   border: 1px solid var(--borde); background: var(--panel); padding: 9px 14px;

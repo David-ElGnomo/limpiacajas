@@ -2,13 +2,7 @@
 
 Generado el 05/12/2026. Casos que conviene comprobar a mano:
 
-- Rotom-Fan: dato de la especie, no de la forma (facil: Provincia Este Zona 2, Provincia Oeste Zona 2; Incursiones Teracristal 4★/5★)
-- Rotom-Frost: dato de la especie, no de la forma (facil: Provincia Este Zona 2, Provincia Oeste Zona 2; Incursiones Teracristal 4★/5★)
-- Rotom-Heat: dato de la especie, no de la forma (facil: Provincia Este Zona 2, Provincia Oeste Zona 2; Incursiones Teracristal 4★/5★)
-- Rotom-Mow: dato de la especie, no de la forma (facil: Provincia Este Zona 2, Provincia Oeste Zona 2; Incursiones Teracristal 4★/5★)
-- Rotom-Wash: dato de la especie, no de la forma (facil: Provincia Este Zona 2, Provincia Oeste Zona 2; Incursiones Teracristal 4★/5★)
-- Toxtricity-Low-Key: dato de la especie, no de la forma (facil: Cueva Alfornada; Incursiones Teracristal 5★)
-- Polteageist-Antique: dato de la especie, no de la forma (facil: Evoluciona de Sinistea (Provincia Este Zona 3, Provincia Sur Zona 6; Incursiones Teracristal 2★); Incursiones Teracristal 4★/5★)
+- Ninguno.
 
 ## Solo con intercambio
 
@@ -33,6 +27,11 @@ Generado el 05/12/2026. Casos que conviene comprobar a mano:
 - Tauros de Paldea (combatiente): Salvaje en Paldea (Tauros de Paldea, raza combatiente)
 - Typhlosion de Hisui: La forma de Hisui no se puede conseguir en Púrpura sin DLC
 - Slowking de Galar: La forma de Galar no se puede conseguir en Púrpura sin DLC
+- Rotom Ventilador: Captura Rotom (Provincia Este/Oeste, Zona 2) y cambia su forma con el Catálogo Rotom
+- Rotom Frío: Captura Rotom (Provincia Este/Oeste, Zona 2) y cambia su forma con el Catálogo Rotom
+- Rotom Calor: Captura Rotom (Provincia Este/Oeste, Zona 2) y cambia su forma con el Catálogo Rotom
+- Rotom Corte: Captura Rotom (Provincia Este/Oeste, Zona 2) y cambia su forma con el Catálogo Rotom
+- Rotom Lavado: Captura Rotom (Provincia Este/Oeste, Zona 2) y cambia su forma con el Catálogo Rotom
 - Samurott de Hisui: La forma de Hisui no se puede conseguir en Púrpura sin DLC
 - Zoroark de Hisui: La forma de Hisui no se puede conseguir en Púrpura sin DLC
 - Stunfisk de Galar: La forma de Galar no se puede conseguir en Púrpura sin DLC
@@ -42,4 +41,6 @@ Generado el 05/12/2026. Casos que conviene comprobar a mano:
 - Decidueye de Hisui: La forma de Hisui no se puede conseguir en Púrpura sin DLC
 - Lycanroc Crepuscular: Salvaje en la Provincia Norte (Zona 1)
 - Lycanroc Nocturna: Salvaje: Cueva Alfornada, Área Cero, Pasaje Dalizapa, Montaña Glaseado, Provincia Norte (Zona 1)
+- Toxtricity Grave: Toxtricity salvaje en la Cueva Alfornada; al evolucionar, la forma depende de la naturaleza
+- Polteageist Genuina: Evoluciona de un Sinistea genuino (raro en estado salvaje) con la Tetera Rota
 - Sinistcha Exquisita: Requiere el DLC (El tesoro oculto del Área Cero)
