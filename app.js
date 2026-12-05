@@ -358,7 +358,8 @@ function montarVarios() {
     const trozos = $('#varios-texto').value.split(/[,;\n]+/).map(t => t.trim()).filter(Boolean);
     const nuevos = [], fallos = [];
     for (const t of trozos) {
-      const clave = normalizar(t).replace(/[^a-z0-9♀♂]/g, '');
+      const genero = t.replace(/\b(hembra|female)\b/i, '♀').replace(/\b(macho|male)\b/i, '♂');
+      const clave = normalizar(genero).replace(/[^a-z0-9♀♂]/g, '');
       const p = exactos.get(clave) || (buscar(t, 2).length === 1 ? buscar(t, 1)[0] : null);
       if (p) nuevos.push(p); else fallos.push(t);
     }
